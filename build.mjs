@@ -239,9 +239,8 @@ ${body}
         <a href="/reports.json">Metadata (JSON)</a>
       </div>
       <div>
-        <h2 class="footer__h">About</h2>
-        <a href="/about/">About H Heuristics</a>
-        <a href="/about/#citation">Citation policy</a>
+        <h2 class="footer__h">H Heuristics</h2>
+        <a href="https://www.hheuristics.com">hheuristics.com</a>
         <a href="mailto:${config.email}">Contact</a>
       </div>
     </div>
@@ -754,61 +753,6 @@ function pageTopic(t) {
   });
 }
 
-function pageAbout(reports) {
-  const body = `
-<section class="pagehead">
-  <div class="wrap">
-    <p class="eyebrow">About</p>
-    <h1 class="pagehead__title">H Heuristics</h1>
-    <p class="pagehead__lede">${esc(config.tagline)}</p>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap"><div class="prose prose--page">
-    <p class="prose__lede">H Heuristics is a multidisciplinary, founder-led organization established by Hunter Hughes. It works at the intersection of research, business, politics, media, and civic discourse, and this platform is where its research is published, openly and in full.</p>
-
-    <p>The organization produces original research, analytical publications, and frameworks, and takes part in public discussion of the forces shaping economic development, technological transformation, environmental change, geopolitics, and societal resilience. Alongside its consulting, publishing, and media work, research is the part of H Heuristics that is meant to be read, checked, cited, and argued with. That is what appears here.</p>
-
-    <h2>Research on this platform</h2>
-    <p>The reports are long-form and organised as a numbered series, and they cover more than any single discipline. They take different forms: empirical studies built on public data, syntheses of the peer-reviewed literature, and conceptual and theoretical work that proposes a hypothesis and sets out how it could be tested. Across the series there are four main lines of work.</p>
-    <ul>
-      <li><strong>Systemic risk and the polycrisis.</strong> How crises interact, cascade, and compound, and what keeps repair ahead of stress: the Polycrisis Apocalypse reports, human exposure and survivability, and the geography of risk.</li>
-      <li><strong>Resilience, development, and the energy transition.</strong> Climate adaptation, development finance, clean energy, infrastructure, public health, and the conditions under which emerging economies can converge.</li>
-      <li><strong>Civilization, demography, and institutions.</strong> Population change, social cohesion, and the shifting balance of global power, including the Post-Peak Civilization reports.</li>
-      <li><strong>Complexity and natural form.</strong> The Architecture of Creation series on recurring structure across physics, life, mathematics, and human systems, and the Human Variant reports on why similar forms recur in human appearance.</li>
-    </ul>
-    <p>Reports are filed under <a href="/topics/">topics</a> that can overlap, because one report often belongs to several of these lines. The audience is anyone who has to understand these questions or make decisions about them: analysts, policy staff, practitioners, researchers, students, and curious general readers.</p>
-
-    <h2>Method</h2>
-    <p>Reports synthesise institutional and peer-reviewed research, and where they present original calculations they say what was computed and with what assumptions. Quantitative claims are attributed to a primary or authoritative secondary source. Many reports grade their claims on a four-level evidence scale, from established (A) to speculative (D), and keep findings, scenarios, and hypotheses apart. Each report states which of its figures are conceptual schematics, which are illustrative models, and which report values drawn from cited sources. The reports set out mechanisms and their implications, not forecasts, and speculative claims are labelled as such.</p>
-
-    <h2>Access and licensing</h2>
-    <p>Every report is open access and free to read and download. No registration, no paywall, no tracking. Most reports are released under <a href="${config.licenses['CC BY 4.0'].url}" rel="license noopener" target="_blank">CC BY 4.0</a>, which allows sharing and adaptation with attribution; a few carry a more restrictive Creative Commons licence such as <a href="${config.license.url}" rel="license noopener" target="_blank">${esc(config.license.name)}</a>. Each report page states its own licence, and that is the one that governs.</p>
-
-    <h2 id="citation">Citation</h2>
-    <p>Each report page carries a structured citation in APA, Chicago, and BibTeX form, alongside its report number in the ${esc(config.series)} series. Report pages also expose Google Scholar citation metadata and Dublin Core tags, so the series can be indexed and cited like any other working-paper series. Machine-readable metadata for the whole series is available at <a href="/reports.json">/reports.json</a>, and new reports are announced on the <a href="/feed.xml">RSS feed</a>.</p>
-
-    <h2>Contact</h2>
-    <p>Corrections, questions, and requests are welcome at <a href="mailto:${config.email}">${config.email}</a>.</p>
-
-    <hr class="rule">
-    <p class="prose__meta">The series currently comprises ${reports.length} reports, published between ${fmtDate(
-      reports[reports.length - 1].published
-    )} and ${fmtDate(reports[0].published)}.</p>
-  </div></div>
-</section>`;
-
-  return layout({
-    title: 'About',
-    description: 'About H Heuristics — a multidisciplinary, founder-led organization publishing open-access research on systemic risk, resilience, development, civilization, and the structure of complex systems.',
-    canonical: `${SITE}/about/`,
-    head: `<meta property="og:type" content="website">\n<meta property="og:url" content="${SITE}/about/">\n`,
-    body,
-    activeNav: '/about/',
-  });
-}
-
 function page404() {
   return layout({
     title: 'Page not found',
@@ -833,7 +777,6 @@ function sitemap(reports, topics) {
     { loc: `${SITE}/`, pri: '1.0', freq: 'weekly' },
     { loc: `${SITE}/reports/`, pri: '0.9', freq: 'weekly' },
     { loc: `${SITE}/topics/`, pri: '0.5', freq: 'monthly' },
-    { loc: `${SITE}/about/`, pri: '0.4', freq: 'yearly' },
     ...reports.map((r) => ({ loc: r.absUrl, pri: '0.8', freq: 'monthly', lastmod: r.updated })),
     ...reports.map((r) => ({ loc: r.pdfAbsUrl, pri: '0.7', freq: 'yearly', lastmod: r.updated })),
     ...topics.map((t) => ({ loc: `${SITE}/topics/${t.slug}/`, pri: '0.5', freq: 'monthly' })),
@@ -933,7 +876,6 @@ function build() {
   write('index.html', pageHome(reports, topics));
   write('reports/index.html', pageReports(reports, topics));
   write('topics/index.html', pageTopicsIndex(topics));
-  write('about/index.html', pageAbout(reports));
   write('404.html', page404());
   for (const r of reports) write(`reports/${r.slug}/index.html`, pageReport(r, reports));
   for (const t of topics) write(`topics/${t.slug}/index.html`, pageTopic(t));

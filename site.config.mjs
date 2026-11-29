@@ -84,6 +84,5 @@ export default {
   nav: [
     { href: '/reports/', label: 'Reports' },
     { href: '/topics/', label: 'Topics' },
-    { href: '/about/', label: 'About' },
   ],
 };
