@@ -1,0 +1,70 @@
+{
+  "slug": "architecture-of-physical-cycles",
+  "number": "HH-2026-97",
+  "title": "The Architecture of Physical Cycles",
+  "subtitle": "Cyclical Patterns, Oscillations, and the Mathematical Organization of Nature",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "language": "en",
+  "pdf": "architecture-of-physical-cycles.pdf",
+  "pages": 42,
+  "dek": "A report that surveys physical cycles across about 31 orders of magnitude in period, traces nearly all of them to five mechanisms, analyses sunspot, Mauna Loa CO2 and ice-age records, and proposes reading any cycle through three lenses (recurrence, interaction and progression) with five tests for whether a claimed cycle is real.",
+  "topics": [
+    "Complexity & Natural Form",
+    "Energy Transition"
+  ],
+  "abstract": [
+    "Physical reality is full of things that come back. Atoms vibrate about a hundred trillion times a second, tides rise twice a lunar day, the seasons return every year, sunspots peak roughly every eleven years and ice ages have recurred on 41,000- and 100,000-year rhythms. These cycles span about 31 orders of magnitude in period, from femtosecond oscillations of light to the supercontinent cycle of several hundred million years, yet a small mathematical toolkit describes nearly all of them: trigonometric functions, the harmonic oscillator, the wave equation, Fourier analysis, coupled-oscillator models and nonlinear dynamical systems. This report surveys cyclical behaviour across five scales (microscopic, mechanical and electromagnetic, planetary, geophysical and astronomical) and traces almost all of it to five mechanisms: restoring force with inertia, conservative orbital motion, periodic external forcing, self-sustained feedback and coupling between oscillators.",
+    "It combines a review of the physics literature with simulations and three public datasets. The yearly sunspot record since 1700 has a dominant period of 11.0 years, although individual cycles lasted from 7 to 17 years. The Mauna Loa CO2 record shows a seasonal swing of about 5.8 ppm on top of a rise from 316 ppm in 1959 to 427 ppm in 2025. The LR04 deep-sea sediment stack shows the ice-age rhythm shifting from about 41,000 to about 98,000 years around a million years ago, even though orbital forcing did not change. Together with analyses of tides, orbital resonances and synchronisation, these results show that nature's cycles are nested and interacting. The report argues that the same mathematics recurs for identifiable reasons (linearisation near equilibrium, symmetry and conservation laws, superposition, coupling and universality in nonlinear dynamics), cautions that a shared form does not imply a shared cause, and shows that random noise can produce convincing pseudo-cycles.",
+    "Its central proposition is that recurrence does not imply stagnation: most real cycles lose energy, drift or change regime. As a proposed framework open to testing, it suggests reading any physical cycle through three lenses, Recurrence, Interaction and Progression, and offers five tests for judging whether a claimed cycle is real. It then discusses how understanding physical cycles supports tide and monsoon forecasting, clean power systems designed around natural variability, space-weather preparedness and resonance-safe engineering, and labels that discussion as the author's interpretation and not established physics. It closes with a research agenda for extending the framework to biological and socioeconomic cycles in the Architecture of Creation series."
+  ],
+  "findings": [
+    "Cycles span the whole physical scale, from periods of about 10 to the minus 15 seconds for visible light to about 10 to the 16 seconds for the supercontinent cycle, and the report groups them into five scales: microscopic, mechanical and electromagnetic, planetary, geophysical and astronomical.",
+    "The shared mathematics has a reason and is not evidence of a single hidden cause: almost any system near a stable equilibrium behaves like a harmonic oscillator because the first term of its energy landscape is a parabola, steady rotation projects onto sines and cosines, and any repeating signal can be split into sines by Fourier analysis.",
+    "Five mechanisms generate almost all physical cycles: restoring force with inertia, conservative orbital motion, periodic external forcing, self-sustained feedback (limit cycles) and coupling between oscillators. The report argues that knowing which mechanism is at work matters more than spotting a period.",
+    "In the public data it analyses, the sunspot record since 1700 has a dominant period of 11.0 years with individual cycles of 7 to 17 years; the spring-neap tide cycle of 14.77 days is a beat between the Moon's 12.42-hour and the Sun's 12.00-hour tides; the Mauna Loa seasonal CO2 swing averaged about 5.8 ppm in 2016 to 2025 on a rise from 316 to 427 ppm since 1959; and the dominant ice-age period shifted from about 41,000 to about 98,000 years across the Mid-Pleistocene Transition in the LR04 record, although orbital forcing did not change.",
+    "Cycles are nested and interacting. The tide is the sum of dozens of astronomical periods, Earth's orbit modulates climate on 23, 41, 100 and 405 thousand-year periods, and coupled oscillators such as pendulum clocks, fireflies and power grids synchronise abruptly once coupling passes a critical strength, as in the Kuramoto model.",
+    "Recurrence is not stagnation. Earth's day lengthens by about 1.8 milliseconds per century as tides transfer spin to the Moon's orbit, and the Keeling curve repeats its seasonal cycle while the atmospheric concentration keeps climbing. The report proposes reading every cycle through three lenses, Recurrence, Interaction and Progression, and describes this framework and its five-scale architecture of cycles as working proposals offered for testing.",
+    "Not every wiggle is a cycle. Smoothed noise and red noise produce convincing pseudo-cycles, so the report offers five tests for a claimed cycle and argues that the sunspot cycle, tides and orbital forcing pass them while many proposed economic and historical waves do not.",
+    "It sets out applications (tide and monsoon forecasting, clean power designed around daily and seasonal resource cycles, space-weather preparedness, resonance-safe engineering) and a research agenda. It labels the link from these applications to the H Heuristics development agenda as interpretation, states that physical cycles are not a lever that closes the Century Pathways gap on their own, and leaves their quantitative value to future work."
+  ],
+  "keywords": [
+    "physical cycles",
+    "oscillation",
+    "periodicity",
+    "resonance",
+    "synchronization",
+    "tides",
+    "Milankovitch cycles",
+    "solar cycle",
+    "nonlinear dynamics",
+    "Keeling curve",
+    "ice ages",
+    "Architecture of Creation"
+  ],
+  "jelCodes": [],
+  "jelNote": "",
+  "method": "A review and analysis report in the Architecture of Creation series. It reviews the physics of oscillation, waves, Fourier analysis, coupled oscillators and nonlinear dynamics, and analyses three public datasets: the SILSO sunspot record, the NOAA Mauna Loa CO2 record and the LR04 benthic oxygen-isotope stack. Simulations of oscillators, synchronisation, chaos and tides are computed from textbook equations, and stylised figures are labelled as illustrations and not measurements. Established physics is cited to its sources and kept separate from the Recurrence, Interaction and Progression framework, the five-scale architecture of cycles and the application tables, which the report describes as working proposals and interpretation offered for testing. It contains 18 figures and 9 tables across nine numbered sections.",
+  "contents": [
+    "Executive Summary",
+    "1. Why Cycles? The Question and the Approach",
+    "2. The Mathematical Foundations of Cycles",
+    "3. Physical Mechanisms of Cyclical Behaviour",
+    "4. Cycles Across Physical Scales",
+    "5. Nested and Interconnected Cycles",
+    "6. Recurrence, Transformation and Progression",
+    "7. Why the Same Mathematics Keeps Appearing",
+    "8. Physical Cycles and Human Prospects",
+    "9. Research Agenda and Conclusion"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24639753",
+  "license": "CC BY-NC-ND 4.0"
+}
