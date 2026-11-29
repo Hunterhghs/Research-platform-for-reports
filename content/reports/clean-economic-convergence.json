@@ -1,0 +1,73 @@
+{
+  "slug": "clean-economic-convergence",
+  "number": "HH-2026-99",
+  "title": "Clean Economic Convergence",
+  "subtitle": "How Developing Economies Can Close the Gap by Building on Clean Energy, Clean Industry and Modern Infrastructure",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "language": "en",
+  "pdf": "clean-economic-convergence.pdf",
+  "pages": 46,
+  "dek": "A report that sets out Clean Economic Convergence, the idea that developing economies can close income and living-standards gaps by building on clean energy, clean industry and modern infrastructure, documents the gaps and the route taken so far from public data, and states six testable propositions with illustrative scenarios.",
+  "topics": [
+    "Emerging Markets",
+    "Energy Transition",
+    "Development Finance"
+  ],
+  "abstract": [
+    "Clean Economic Convergence is presented in this report as a proposed framework, developed by Hunter Hughes, Founder of H Heuristics, and open to testing. It describes how developing and emerging economies can narrow gaps in income, productivity, technology, infrastructure and living standards with advanced economies by building on clean energy, clean industry and modern infrastructure, rather than repeating the high-carbon, high-pollution path of earlier industrialisers. It argues that catching up and cleaning up now reinforce each other: steep falls in the cost of solar, wind, batteries and electric motors mean the clean option is often the cheapest way to deliver the energy services a converging economy needs. The report states that every reference in it is to an independent source, and describes the concept as the plain-language entry point to a wider H Heuristics agenda on sustainable convergence, clean development and technology diffusion.",
+    "Using public data from the World Bank, Our World in Data and IRENA, the report documents the gaps and the route taken so far. Income per person in low- and middle-income economies rose from 13% to 23% of the high-income level between 2000 and 2024, but excluding China and India the ratio barely moved (18% to 20%) and low-income countries fell back from 4.5% to 4.1%. A person in a low-income country uses about 190 kWh of electricity a year, against 8,989 kWh in high-income countries. Of 102 developing economies, 45 converged on income in 2000-22 while emissions per person rose at least half as fast as income, and they hold 74% of the population studied. There is also evidence of a latecomer advantage: countries that first passed $10,000 per person after 2000 emitted a median 3.1 tonnes of CO2 per person at that point, against 4.3 tonnes for those that crossed before 1970.",
+    "The report identifies five channels through which clean pathways can speed up convergence (cheaper and more reliable energy, lower fuel-import bills, healthier and more productive people, new industrial capabilities, and resilience to shocks) and treats their combination as a development multiplier. It argues that the binding constraint is finance, not technology, since capital for clean energy costs two to three times as much in key emerging economies as in advanced ones. In an illustrative scenario with identical income gains, a fossil route adds about 2,814 billion tonnes of CO2 from developing economies by 2100 and a clean route about 633 billion tonnes. The report states that the scenarios are illustrations, not forecasts, and that its country classifications use national averages and its latecomer comparison does not control for structure, climate or resources. It closes with seven policy priorities, a Clean Convergence Dashboard and a research agenda built on six testable propositions."
+  ],
+  "findings": [
+    "Catch-up is real but narrow. Income per person in low- and middle-income economies rose from 13% to 23% of the high-income level over 2000-2024, but excluding China and India the ratio barely moved (18% to 20%), low-income countries fell back from 4.5% to 4.1%, and the dollar gap widened from about $36,000 to $45,000 per person.",
+    "Energy is among the widest gaps: about 190 kWh of electricity per person per year in low-income countries against 8,989 kWh in high-income countries, with about 655 million people without electricity and 2.0 billion cooking with polluting fuels.",
+    "Most catch-up so far has been carbon-intensive. Of 102 developing economies, 45 converged on income in 2000-22 while emissions per person rose at least half as fast as income; they hold 74% of the population studied, and only 11% live where convergence came with falling or slow-growing emissions.",
+    "Latecomers already converge more cleanly: countries that first passed $10,000 per person after 2000 emitted a median 3.1 tonnes of CO2 per person at that point, against 4.3 tonnes for those that crossed before 1970. The report notes that this comparison does not control for economic structure, climate or resources.",
+    "The clean route is argued to be now the low-cost route for most new capacity: solar module prices have fallen about 1,101-fold since 1975, new onshore wind and solar are the cheapest sources of new power in most markets, and battery packs averaged $108 per kWh in 2025, according to IRENA and BloombergNEF data it cites.",
+    "Clean pathways are argued to pay off through five channels across six dimensions (economic, social, environmental, institutional, technological and geographic), and the report treats this development multiplier as the concept's core mechanism. It says the evidence on the growth effects of energy access is mixed and depends on complements such as credit, skills and markets, and that firm- and farm-level evidence on long-run productivity is still thin.",
+    "Finance, not technology, is argued to be the binding constraint: capital for clean energy costs two to three times as much in key emerging economies as in advanced economies, and Africa receives about 2% of global clean energy investment. The report also lists barriers in debt and fiscal space, grids and institutions, supply chains and minerals, lock-in, and risks of the clean route itself.",
+    "In its illustrative scenario model, which omits climate feedbacks and the growth effects of the multiplier, income per person reaches about 27% of the high-income level by 2050 and 33% by 2100 at the historical pace of convergence (33% and 46% at 1.5 times that pace). The route matters far more than the speed for emissions: about 2,814 billion tonnes of cumulative CO2 on a fossil route and 633 billion on a clean route for the same incomes. The report notes that even the clean route exceeds the remaining 1.5°C budget on its own, so rich economies must decarbonise faster still.",
+    "It states the concept as six propositions that could each be shown to be wrong (cost advantage, development multiplier, latecomer advantage, finance constraint, resilience dividend and a lock-in window to about 2040), with a research question and a test for each, and sets out seven policy priorities, roles for actors and a Clean Convergence Dashboard."
+  ],
+  "keywords": [
+    "clean economic convergence",
+    "economic convergence",
+    "clean energy",
+    "leapfrogging",
+    "latecomer advantage",
+    "development economics",
+    "emerging economies",
+    "Global South",
+    "clean industrialisation",
+    "energy transition",
+    "cost of capital",
+    "development multiplier"
+  ],
+  "jelCodes": [],
+  "jelNote": "",
+  "method": "A concept and framework report that combines a literature review with public-data analysis and simple illustrative scenarios. Data come from the World Bank World Development Indicators, Our World in Data energy and CO2 datasets (based on the Energy Institute, Ember and the Global Carbon Project) and IRENA, and the report states that every reference is to an independent source, with no H Heuristics entries in its reference list. Income gaps, energy gaps and a classification of 102 developing economies by whether income convergence came with fast or slow emissions growth are the author's calculations, using territorial emissions and national averages. The latecomer analysis compares economies reaching an income threshold in different eras without controlling for their structure, climate or resources. The scenario model treats low- and middle-income economies as one group: high-income GDP per person grows at 1.2% a year, developing economies close the log gap at 1.3% of the gap a year (the 2000-2024 rate) or 1.5 times that, population grows at 0.8% a year to 2050 and 0.2% after, and carbon intensity falls at 1.2% a year on the fossil route and at a rate rising to 7% a year by 2035 on the clean route. These are scenarios, not forecasts, and omit climate feedbacks and growth effects of the clean route. The concept and its six propositions are the author's proposal, offered for testing. It contains 14 figures and 9 tables across ten numbered sections.",
+  "contents": [
+    "Executive Summary",
+    "1. Why Clean Economic Convergence, Why Now",
+    "2. The Concept",
+    "3. The Gaps to Close",
+    "4. The Old Route and Its Costs",
+    "5. Why the Clean Route Is Now Open",
+    "6. How Clean Pathways Drive Convergence",
+    "7. Country Pathways",
+    "8. Barriers on the Clean Route",
+    "9. Pathways to 2050 and 2100",
+    "10. An Agenda for Clean Economic Convergence"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.6084/m9.figshare.35148346",
+  "license": "CC BY-NC-ND 4.0"
+}
