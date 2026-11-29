@@ -1,0 +1,72 @@
+{
+  "slug": "clean-economic-convergence-defining-contribution",
+  "number": "HH-2026-100",
+  "title": "Clean Economic Convergence: A Defining Contribution",
+  "subtitle": "Provenance, Evidence and Adoption of a Proposed Development Framework",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-11-29",
+  "updated": "2026-11-29",
+  "language": "en",
+  "pdf": "clean-economic-convergence-defining-contribution.pdf",
+  "pages": 31,
+  "dek": "A companion to HH-2026-99 in which H Heuristics designates Clean Economic Convergence as one of its principal ideas, records the term's provenance, summarises the supporting public-data evidence, rates the framework against ten criteria in an openly labelled self-assessment, and sets out an adoption roadmap and twelve research questions that could confirm or overturn it.",
+  "topics": [
+    "Emerging Markets",
+    "Energy Transition",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This paper sets out the case for treating Clean Economic Convergence as a distinct framework within the work of H Heuristics. The framework, presented as developed by Hunter Hughes, Founder of H Heuristics, holds that catching up and cleaning up are complementary goals: emerging economies can raise income, productivity and technological capability by building on clean energy, clean industry and modern infrastructure, instead of repeating the high-carbon path of earlier industrialisers. It organises the idea around five mechanisms (clean technology diffusion, economic convergence, sustainable industrialisation, development multipliers and global development integration) that produce seven mutually reinforcing outcomes, and states six testable propositions. It is presented as a proposed framework open to testing, and scenario results are illustrations, not forecasts.",
+    "The paper documents the need for the framework and the record of the term. It maps the scholarly literature with OpenAlex phrase counts, which show large literatures on each half of the framework (9,599 works on \"green growth\", 2,884 on \"economic convergence\") and very little at their intersection, and it records that all works using \"clean economic convergence\" or \"clean convergence\" in a development-economics sense are by the author, the earliest deposited on 29 August 2026. It re-uses the public-data analysis of the companion report HH-2026-99: income per person in low- and middle-income economies rose from 13% to 23% of the high-income level over 2000-2024 but barely moved outside China and India, and illustrative scenarios with identical incomes give about 633 billion tonnes of cumulative CO2 on a clean route against 2,814 billion on a fossil route to 2100.",
+    "The paper also places the framework within the wider H Heuristics body of work, as the plain-language face of its signature framework, and assesses it against ten criteria for a notable contribution. The assessment is a self-assessment and is labelled as one: the framework rates strongly on seven criteria, moderately on evidence, and \"not yet\" on independent validation and external uptake, since no independent tests, replications or citations were recorded as of 29 November 2026. The paper closes with an adoption roadmap to 2050, six channels for building the framework's identity, its limitations, and twelve research questions that would strengthen, refine or overturn it."
+  ],
+  "findings": [
+    "The two halves of the framework are large fields studied apart. In OpenAlex (exact phrase in title or abstract, queried 29 November 2026), \"green growth\" appears in 9,599 works and \"economic convergence\" in 2,884, against 346 for \"sustainable convergence\", 65 for \"green convergence\", 19 for \"green windows of opportunity\" and 7 for \"green leapfrogging\".",
+    "The exact phrase \"clean economic convergence\" appears in 5 OpenAlex works, all by Hunter Hughes and all deposited on Figshare in November 2026. Together with \"clean convergence\", 7 works use the terms in a development-economics sense, all by the author and H Heuristics, the earliest deposited on Zenodo on 29 August 2026. The paper notes that this establishes origination, not significance, and that OpenAlex indexes titles and abstracts only, so earlier informal uses in policy documents or grey literature may exist.",
+    "Catch-up has been real but narrow (public data, companion report HH-2026-99). Income per person in low- and middle-income economies rose from 13% to 23% of the high-income level over 2000-2024, but excluding China and India the ratio moved only from 18% to 20%. Of 102 developing economies classified, 45 converged on income while emissions per person rose at least half as fast as income, holding 74% of the population studied.",
+    "Latecomers already converge more cleanly. Economies whose GDP per person first passed $10,000 after 2000 emitted a median 3.1 tonnes of CO2 per person at that point, against 4.3 tonnes for those that crossed before 1970 (1.2 against 2.0 tonnes at $5,000). The cost of new utility-scale solar power fell about 9 times between 2010 and 2024 ($0.41 to $0.043 per kWh).",
+    "In illustrative scenarios that hold income paths fixed and vary only the route, cumulative CO2 from developing economies over 2025-2100 is about 633 billion tonnes on the clean route and 2,814 billion on the fossil route. Faster fossil convergence gives about 3,553 billion tonnes; faster clean convergence about 725 billion with an income ratio of 46% by 2100; a five-year delay in starting the clean route adds about 160 billion tonnes. These are scenarios built on group averages, not forecasts.",
+    "The framework is presented as integrating six existing H Heuristics concepts rather than adding a seventh: Sustainable Convergence is its destination, the Clean Development and Convergent Diffusion programmes its route, and the Development Multiplier its engine. The paper flags two questions as still open: whether \"Clean Economic Convergence\" is the public label for Sustainable Convergence or a distinct theme within it, and whether it should affect the name of the signature framework.",
+    "In the ten-criterion self-assessment, importance, originality, integration, coherence, testability, actionability and communicability are rated Strong, evidence Moderate, and independent validation and external uptake Not yet. The paper acknowledges the conflict of interest in self-assessment, states that no one outside H Heuristics has yet tested, replicated, cited or taught the framework, and lists evidence that would confirm it by 2030 and evidence that would disconfirm it.",
+    "The adoption roadmap uses the portfolio-level central Bass-diffusion scenario from HH-2026-64 (about 140 independent citations by 2030, 670 by 2035 and 2,900 by 2050, range about 1,100-7,900, against about 500 by 2050 without outreach). These figures are for the H Heuristics concept portfolio as a whole, not for this framework alone, and are scenarios, not forecasts."
+  ],
+  "keywords": [
+    "clean economic convergence",
+    "economic convergence",
+    "clean energy transition",
+    "clean technology diffusion",
+    "sustainable industrialisation",
+    "development multiplier",
+    "development economics",
+    "emerging economies",
+    "Global South",
+    "catch-up growth",
+    "research agenda",
+    "adoption roadmap"
+  ],
+  "jelCodes": [],
+  "jelNote": "",
+  "method": "A concept and positioning paper. Its quantitative evidence is re-used from the companion report HH-2026-99, which analyses public data from the World Bank World Development Indicators, Our World in Data energy and CO2 datasets and IRENA for 131 low- and middle-income economies (102 in the convergence typology), plus simple illustrative scenarios. The literature map counts exact phrases in OpenAlex titles and abstracts (queried 29 November 2026); the counts for \"clean economic convergence\" (5), \"clean convergence\" (19), \"green growth\" (9,599) and \"economic convergence\" (2,884) were re-run for this page and matched. The ten-criterion assessment is the author's own self-assessment, which the paper labels as such, and the \"all works are by H Heuristics\" provenance result counts the author's own deposits, so it records origination, not independent recognition. The reference list contains only independent sources; H Heuristics publications are identified by title and report number in the text. The adoption figures are portfolio-level scenarios.",
+  "contents": [
+    "Executive Summary",
+    "1. Clean Economic Convergence at a Glance",
+    "2. The Problem the Framework Solves",
+    "3. The Framework: Five Mechanisms",
+    "4. The Intellectual Contribution and Its Provenance",
+    "5. What the Evidence Shows",
+    "6. Why It Matters Over the Coming Century",
+    "7. Place in the H Heuristics Body of Work",
+    "8. Why It Is One of H Heuristics' Most Notable Contributions",
+    "9. Establishing H Heuristics as a Leading Source",
+    "10. Strategic Positioning and Research Agenda"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24641607",
+  "license": "CC BY-NC-ND 4.0"
+}

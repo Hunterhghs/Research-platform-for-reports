@@ -100,7 +100,7 @@ function loadReports() {
         bytes: fs.statSync(pdfPath).size,
       };
     })
-    .sort((a, b) => (a.published < b.published ? 1 : a.published > b.published ? -1 : b.number.localeCompare(a.number)));
+    .sort((a, b) => (a.published < b.published ? 1 : a.published > b.published ? -1 : b.number.localeCompare(a.number, undefined, { numeric: true })));
 
   const seen = new Set();
   for (const r of reports) {
