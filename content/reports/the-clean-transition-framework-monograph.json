@@ -1,0 +1,77 @@
+{
+  "slug": "the-clean-transition-framework-monograph",
+  "number": "HH-2026-102",
+  "title": "The Clean Transition",
+  "subtitle": "Transforming Global Economic, Energy, Industrial, and Technological Systems to Decouple Human Prosperity from Environmental Degradation",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "language": "en",
+  "pdf": "the-clean-transition-framework-monograph.pdf",
+  "pages": 21,
+  "dek": "A 21-page foundational monograph formalizing H Heuristics' whole-economy definition and eight-pillar operational architecture for The Clean Transition—spanning clean energy and Clean Transition Tariffs, industrial decarbonization, pollution-reduction health dividends, circular infrastructure, Global South household energy, technology diffusion, and macroeconomic decoupling.",
+  "topics": [
+    "Energy Transition",
+    "Infrastructure",
+    "Technology & Innovation",
+    "Public Health",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "The Clean Transition is the broad, long-term transformation of economic and technological systems away from pollution-intensive, carbon-intensive, and environmentally damaging activities toward cleaner, more efficient, sustainable, and resilient alternatives. More than an energy transition, it represents a structural transformation of how economies produce, consume, develop, and interact with the natural environment.",
+    "Across ten structured sections and nine custom data visualizations, this monograph formalizes H Heuristics' whole-economy definition and eight-pillar operational architecture for The Clean Transition: (1) Clean Energy & Electrification—including Clean Transition Tariffs (CTTs) for high-load AI data centers and industrial buyers; (2) Industrial Decarbonization across green steel, LC3 cement, and clean industrial parks; (3) Pollution Reduction and its projected $5.9 trillion annual global health and labor dividend by 2040; (4) Clean Infrastructure, Urban Mobility & Circular Resource Systems; (5) Clean Household Energy and e-Cooking in the Global South; (6) Technology Diffusion and Clean Economic Convergence; (7) Macroeconomic Effects and absolute GDP-emissions decoupling (+40 million net global jobs by 2035); and (8) the Clean Transition Readiness Index & 2027–2050 Execution Roadmap."
+  ],
+  "findings": [
+    "Global clean energy capital reached roughly $2.2 trillion in 2026—nearly double the $1.2 trillion flowing to fossil fuels—signaling a structural capital crossover toward clean electricity (projected to reach 84% of global generation by 2040).",
+    "Clean Transition Tariffs (CTTs) allow high-load electricity buyers—such as hyperscale AI data centers and industrial parks—to fund clean firm power (geothermal, long-duration storage, advanced nuclear) without shifting grid-expansion costs onto residential ratepayers.",
+    "Decarbonizing hard-to-abate heavy industry through hydrogen direct-reduced iron (H2-DRI) green steel, limestone calcined clay cement (LC3), industrial heat pumps, and shared clean industrial parks cuts emissions while improving long-run industrial competitiveness.",
+    "Simultaneous abatement of ambient PM2.5, indoor biomass smoke, water contamination, and toxic chemical exposure avoids an estimated $5.9 trillion per year in global health, mortality, and labor-productivity losses by 2040.",
+    "Expanding solar-battery microgrids and electric cooking (e-cooking) across the Global South cuts household indoor particulate exposure by up to 92%, frees hundreds of hours per year in women's unpaid fuel-collection time, and directly accelerates Clean Economic Convergence.",
+    "Absolute decoupling of GDP growth from emissions and material throughput is projected to generate roughly +40 million net global jobs by 2035 when paired with blended-finance WACC compression and an eight-pillar Clean Transition Readiness Index."
+  ],
+  "keywords": [
+    "the clean transition",
+    "clean energy",
+    "electrification",
+    "clean transition tariffs",
+    "industrial decarbonization",
+    "pollution reduction",
+    "clean infrastructure",
+    "circular resource systems",
+    "clean cooking",
+    "technology diffusion",
+    "clean economic convergence",
+    "h heuristics"
+  ],
+  "jelCodes": [
+    "O13",
+    "O33",
+    "Q43",
+    "Q56",
+    "Q58"
+  ],
+  "jelNote": "Economic Development: Agriculture, Natural Resources, Energy, and Environment; Technological Change; Energy and the Macroeconomy; Environment and Development; Environmental Economics: Government Policy.",
+  "method": "Cross-sectoral empirical synthesis of open multilateral energy, industrial, public-health, and macroeconomic datasets (IEA, IRENA, World Bank, IMF, UNEP, WHO, UNIDO, OECD) calibrated in constant 2025 USD and integrated into H Heuristics' eight-pillar Clean Transition Readiness Index. The Clean Transition is an established policy and economic term for which Hunter Hughes and H Heuristics (2026) formalize a whole-economy definition and operational architecture.",
+  "contents": [
+    "01. Defining The Clean Transition",
+    "02. Clean Energy, Electrification & CTTs",
+    "03. Industrial Decarbonization & Manufacturing",
+    "04. Pollution Reduction & Health Dividend",
+    "05. Clean Infrastructure, Mobility & Circularity",
+    "06. Clean Household Energy in the Global South",
+    "07. Technology Diffusion & Clean Convergence",
+    "08. Macroeconomic Effects of Transformation",
+    "09. Readiness Index & 2027–2050 Roadmap",
+    "10. Scholarly & Institutional References"
+  ],
+  "backmatter": [
+    "Scholarly & Institutional References",
+    "Colophon & Open-Access Attribution"
+  ],
+  "doi": "10.5281/zenodo.24742996",
+  "license": "CC BY 4.0"
+}
