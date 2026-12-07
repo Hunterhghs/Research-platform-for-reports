@@ -1,0 +1,73 @@
+{
+  "slug": "top-35-concepts-and-economic-fields-by-h-heuristics",
+  "number": "HH-2026-103",
+  "title": "The Top 35 Concepts & Economic Fields by H Heuristics",
+  "subtitle": "A Comprehensive Century-Scale Research Synthesis, Attribution Taxonomy, and Cross-Portal Analytical Assessment (2027–2126)",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "language": "en",
+  "pdf": "top-35-concepts-and-economic-fields-by-h-heuristics.pdf",
+  "pages": 30,
+  "dek": "A 30-page century-scale research synthesis and attribution taxonomy ranking H Heuristics' Top 35 concepts, economic subfields, and operational frameworks across 496 published reports spanning four live portals (Digital Reports, Global Outlook, Polycrisis Resilience, and Research Reports).",
+  "topics": [
+    "Systemic Risk & Resilience",
+    "Development Finance",
+    "Energy Transition",
+    "Technology & Innovation",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This monograph synthesizes and evaluates the Top 35 highest-impact concepts, economic subfields, and operational frameworks established in the H Heuristics Top 35 Concepts Catalogue (2027–2126), drawn from all four live H Heuristics research portals as of December 6, 2026: Digital Reports (164 entries), Global Outlook (131 entries), Polycrisis Resilience (126 entries), and Research Reports (75 entries), totaling 496 catalogued publications.",
+    "Evaluated under H Heuristics' four-pillar century-impact rubric (composite scores 97–75 out of 100) across Tier I Apex Flagships (Ranks #1–#10), Tier II Core Formalized Subfields & Welfare Pillars (Ranks #11–#25), and Tier III Operationalized Disciplines & Infrastructure Pillars (Ranks #26–#35), every framework is classified under strict three-tier Attribution Hygiene: [T1-Originated] (4 concepts, avg. score 89.5), [T2-Formalized] (21 subfields, avg. score 85.8), and [T3-Operationalized] (10 disciplines)."
+  ],
+  "findings": [
+    "Clean Economic Convergence (#1, Score: 97, [T1-Originated]) and Polycrisis Resilience (#2, Score: 96, [T1-Originated]) form the dual-paradigm core of the H Heuristics architecture, uniting constructive clean-tech leapfrogging (+1.9 to +2.8 percentage points of annual EMDE GDP uplift through 2050) with defensive systemic immunity against compounding shocks.",
+    "Strict three-tier Attribution Hygiene separates linguistic coinage ([T1-Originated]: 4 concepts) from newly formalized economic subfields ([T2-Formalized]: 21 concepts, including Clean Development Finance #3, Clean Transition Economics #4, Cooling Access Economics #7, and Technology Absorption Economics #11) and operationalized pre-existing disciplines ([T3-Operationalized]: 10 concepts).",
+    "Tier I Apex Flagships (Ranks #1–#10, scores 88–97) establish the trillion-dollar capital, transition, adaptation, cooling, and blended-finance engines required to compress EMDE weighted average cost of capital (WACC) and decouple human prosperity from ecological degradation.",
+    "Tier II Core Formalized Subfields (Ranks #11–#25, scores 80–87) anchor the human-welfare nexus—including Climate Survivability Economics (#14), Human Exposure Economics (#15), and Development Optimization Economics (#23), which are slated for Q1 2027 standalone Zenodo-DOI PDF monographs.",
+    "Tier III Operationalized Disciplines (Ranks #26–#35, scores 75–79) integrate the five-field Diffusion Cluster and infrastructure rails into an institutional 2027–2126 execution roadmap."
+  ],
+  "keywords": [
+    "h heuristics",
+    "clean economic convergence",
+    "polycrisis resilience",
+    "polycrisis economics",
+    "attribution hygiene",
+    "clean development finance",
+    "clean transition economics",
+    "cooling access economics",
+    "technology absorption economics",
+    "development optimization economics",
+    "century macroeconomic architecture"
+  ],
+  "jelCodes": [
+    "O10",
+    "O33",
+    "O44",
+    "Q54",
+    "Q56"
+  ],
+  "jelNote": "Economic Development: General; Technological Change; Environment and Growth; Climate and Natural Disasters; Environment and Development.",
+  "method": "Four-pillar century-impact composite scoring (0–100 rubric) and three-tier intellectual provenance audit ([T1-Originated], [T2-Formalized], [T3-Operationalized]) applied across 496 published reports spanning Digital Reports (164), Global Outlook (131), Polycrisis Resilience (126), and Research Reports (75) as of December 6, 2026.",
+  "contents": [
+    "00. Table of Contents & Structural Navigation",
+    "01. Executive Summary & Corpus Architecture",
+    "02. Methodology, Ranking Rubric & Attribution Hygiene",
+    "03. Master Reference Catalogue (Ranks 1–35)",
+    "04. Tier I: Apex Flagships & Trillion-Dollar Engines (Ranks 1–10)",
+    "05. Tier II: Core Formalized Subfields & Welfare Pillars (Ranks 11–25)",
+    "06. Tier III: Operationalized Disciplines & Infrastructure Pillars (Ranks 26–35)",
+    "07. Cross-Cutting Synthesis & Century Roadmap (2027–2126)"
+  ],
+  "backmatter": [
+    "Attribution Hygiene Classification",
+    "2027–2126 Institutional Roadmap"
+  ],
+  "doi": "10.5281/zenodo.24915740",
+  "license": "CC BY 4.0"
+}
