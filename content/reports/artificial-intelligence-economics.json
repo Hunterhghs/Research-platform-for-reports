@@ -1,0 +1,65 @@
+{
+  "slug": "artificial-intelligence-economics",
+  "number": "HH-2026-106",
+  "title": "Artificial Intelligence Economics",
+  "subtitle": "Productivity, Labor Markets, Capital Allocation, Competition, Public Finances, Trade, and Global Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "language": "en",
+  "pdf": "artificial-intelligence-economics.pdf",
+  "pages": 20,
+  "dek": "A 20-page monograph providing an integrated disciplinary blueprint for Artificial Intelligence Economics\u2014uniting the AI capital-formation wave (~2.8% of GDP), the Productivity J-Curve, diffuse task exposure, superstar market concentration, causal ML econometrics, and 2060 growth horizons (+19.5% output/worker).",
+  "topics": [
+    "Technology & Innovation",
+    "AI & Digital Economy",
+    "Labor & Human Capital",
+    "Development Finance",
+    "Global Convergence"
+  ],
+  "abstract": [
+    "Artificial Intelligence Economics is an interdisciplinary field of economics examining the economic implications, mechanisms, and consequences of developing, deploying, adopting, and diffusing artificial intelligence across economic systems\u2014spanning productivity and output, labor markets and wages, capital investment and financial markets, business models and competition, innovation, international trade, public finances, income distribution, and global development convergence.",
+    "In the United States and leading advanced economies, a historic wave of capital formation in AI data centers, semiconductors, and electric power\u2014rivaling or exceeding nineteenth-century railroad build-outs as a share of GDP\u2014coexists with uneven enterprise adoption and modest near-term aggregate productivity gains. Synthesizing macro-investment and general-purpose technology theory, task-based labor economics, industrial-organization models of data and algorithmic competition, financial and fiscal allocation channels, machine-learning econometrics, and international trade dynamics, this monograph provides an integrated disciplinary blueprint for Artificial Intelligence Economics through 2060."
+  ],
+  "findings": [
+    "An unprecedented AI capital-formation wave in data centers, semiconductors, and grid power (projected at ~2.8% of U.S. GDP annually through 2032) lifts demand across electrical and construction trades even as aggregate TFP lags behind.",
+    "Reconciling massive AI capex with modest near-term productivity requires combining task-based workflow reorganization models with the Productivity J-Curve of customization costs, data scarcity, power limits, and human verification (58% trial vs. 14% workflow redesign).",
+    "AI exposes tasks across diffuse industries and regions rather than a single localized sector\u2014compressing within-firm skill gaps (+34% novice lift vs. +2% expert) while risking wider capital\u2013labor income inequality unless broad diffusion and worker transition support take hold.",
+    "Machine learning, double/debiased ML, causal forests, and NLP text-as-data have transformed empirical economics itself, enabling causal inference in high-dimensional settings where traditional linear econometrics breaks down."
+  ],
+  "keywords": [
+    "artificial intelligence economics",
+    "ai capital formation and infrastructure",
+    "productivity lag and task models",
+    "labor markets and capital-labor inequality",
+    "industrial structure and competitiveness",
+    "machine learning econometrics",
+    "long-term economic growth"
+  ],
+  "jelCodes": [
+    "O33",
+    "E22",
+    "J24",
+    "L11",
+    "C55",
+    "F12"
+  ],
+  "jelNote": "Technological Change; Investment and Capital; Human Capital and Labor Productivity; Market Structure and Firm Performance; Large Data Sets and Econometrics; Models of Trade.",
+  "method": "Synthesis of investment-specific technological change and general-purpose technology theory, task-based labor economics, industrial-organization models of data and algorithmic collusion, causal machine learning econometrics, and 2025\u20132060 output-per-worker scenario modeling.",
+  "contents": [
+    "1. Introduction and Disciplinary Architecture",
+    "2. Capital Formation, the AI Infrastructure Boom, and Macroeconomic Investment Dynamics",
+    "3. Deployment, Diffusion, and the AI Productivity Lag \u2014 Task Models and Intangibles",
+    "4. Labor Markets, Diffuse Task Exposure, Wages, and Capital\u2013Labor Inequality",
+    "5. Industrial Structures, Algorithmic Competition, and International Competitiveness",
+    "6. AI as an Economic Research Tool \u2014 Causal Machine Learning and Text-as-Data",
+    "7. Long-Term Economic Growth Horizons Through 2060 and Policy Synthesis",
+    "References"
+  ],
+  "doi": "10.5281/zenodo.25254059",
+  "license": "CC BY 4.0"
+}
