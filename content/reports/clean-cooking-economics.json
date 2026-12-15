@@ -1,0 +1,65 @@
+{
+  "slug": "clean-cooking-economics",
+  "number": "HH-2026-105",
+  "title": "Clean Cooking Economics",
+  "subtitle": "Unit Economics, Financing Models, Infrastructure Architecture, and Policy Pathways for Global Transition",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "language": "en",
+  "pdf": "clean-cooking-economics.pdf",
+  "pages": 20,
+  "dek": "A 20-page monograph formalizing Clean Cooking Economics\u2014unifying household unit economics, fuel-stacking dynamics, health and gender-time externalities ($1,380/yr per household), PAYGO digital collateral, metered results-based carbon finance, and national transition policy.",
+  "topics": [
+    "Energy & Resources",
+    "Development Finance",
+    "Public Health",
+    "Clean Transition",
+    "Technology & Innovation"
+  ],
+  "abstract": [
+    "More than two billion people worldwide continue to rely on polluting traditional biomass, charcoal, coal, and kerosene for daily cooking, generating millions of premature deaths annually, severe gender time-poverty burdens, accelerated forest degradation, and substantial black-carbon emissions. Clean Cooking Economics formalizes the study of the economic systems, unit economics, financing models, supply-chain infrastructure, and policy architectures required to transition households durably from polluting solid and kerosene fuels toward clean cooking solutions\u2014including electricity, liquefied petroleum gas (LPG), biogas, bio-ethanol, and solar-coupled cooking.",
+    "Synthesizing randomized controlled trials, energy-ladder econometrics, household finance experiments, health-capital valuations, and carbon-market integrity audits, this monograph demonstrates why clean cooking lags despite private internal rates of return often exceeding 200%. We establish that liquidity constraints, intra-household bargaining asymmetries, fuel-stacking dynamics, and last-mile infrastructure gaps create a persistent adoption trap\u2014and quantify how blended finance, pay-as-you-go (PAYGO) digital collateral, targeted subsidy reform, and high-integrity results-based climate finance can accelerate universal clean cooking access while unlocking multi-trillion-dollar health, gender-productivity, and climate dividends."
+  ],
+  "findings": [
+    "Household liquidity constraints, present bias, and intra-household bargaining frictions suppress clean-stove adoption below 15% cash uptake even where fuel savings alone deliver 200%\u2013300% annualized private returns.",
+    "Fuel stacking\u2014not linear fuel switching\u2014is the empirical norm across developing economies; durable displacement of biomass requires lowering both upfront appliance capital cost and recurring refill or tariff volatility.",
+    "Pay-as-you-go (PAYGO) digital collateral, mobile money micro-installments, and targeted LPG or e-cooking subsidies double adoption rates while avoiding the fiscal regressivity of untargeted universal fuel subsidies.",
+    "High-integrity results-based carbon finance, coupled with solar-plus-storage microgrids and electric pressure cookers (EPCs), can bridge the US$8\u201310 billion annual financing gap and unlock a 26.5x combined social benefit-to-cost ratio."
+  ],
+  "keywords": [
+    "clean cooking economics",
+    "household air pollution",
+    "energy transition finance",
+    "fuel stacking and unit economics",
+    "pay-as-you-go (PAYGO) credit",
+    "electric cooking and LPG infrastructure",
+    "carbon credit integrity"
+  ],
+  "jelCodes": [
+    "Q41",
+    "Q56",
+    "O13",
+    "I15",
+    "G21",
+    "H23"
+  ],
+  "jelNote": "Energy Demand and Supply; Environment and Development; Agriculture, Natural Resources, Energy, and Environment; Health and Economic Development; Microfinance; Externalities.",
+  "method": "Synthesis of randomized controlled trials, energy-ladder and fuel-stacking econometrics, household finance experiments, health-capital valuations ($1,380/yr social externality wedge), and carbon-market integrity audits.",
+  "contents": [
+    "1. Introduction \u2014 Defining Clean Cooking Economics",
+    "2. Household Unit Economics, Fuel Stacking, and Adoption Frictions",
+    "3. Externalities \u2014 Health, Gender Time Poverty, and Climate Costs",
+    "4. Financing Models \u2014 Consumer Credit, PAYGO, and Carbon Markets",
+    "5. Supply-Chain Infrastructure \u2014 LPG, Electric Cooking, and Bio-Fuels",
+    "6. Public Policy, Subsidy Reform, and National Transition Pathways",
+    "7. Conclusion \u2014 Scaling Universal Clean Cooking Globally",
+    "References"
+  ],
+  "doi": "10.5281/zenodo.25253897",
+  "license": "CC BY 4.0"
+}
