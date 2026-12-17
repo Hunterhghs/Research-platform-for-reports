@@ -1,0 +1,73 @@
+{
+  "slug": "financial-technology-economics",
+  "number": "HH-2026-108",
+  "title": "Financial Technology Economics",
+  "subtitle": "Intermediation Costs, Financial Inclusion, Instant Payment Rails, Remittances, BigTech Credit, Algorithmic Underwriting, Open Banking, Tokenization, and Activity-Based Regulation",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "language": "en",
+  "pdf": "financial-technology-economics.pdf",
+  "pages": 20,
+  "dek": "A 20-page monograph on the economics of financial technology: the stubborn ~2% intermediation wedge, the rise in account ownership from 51% to 79%, India\u2019s 228 billion UPI transactions, remittance costs still at 6.36%, and why open payment rails and activity-based supervision deliver the durable welfare gains.",
+  "topics": [
+    "Development Finance",
+    "Technology & Innovation",
+    "Emerging Markets",
+    "Institutions & Governance"
+  ],
+  "abstract": [
+    "For more than a century, the unit cost of financial intermediation in the United States hovered near 2 percent of intermediated assets a year, even as computing power grew exponentially (Philippon, 2015, 2016). Financial technology attacks that wedge across payments and clearing, credit allocation, deposit-taking, and wealth management by unbundling legacy banking stacks into software, mobile rails, and automated underwriting.",
+    "The World Bank\u2019s Global Findex 2025 records account ownership rising from 51 percent of adults in 2011 to 79 percent in 2024, and formal savings in developing economies rising 16 percentage points since 2021 to 40 percent. About 1.3 billion adults remain unbanked, nearly 900 million of whom already own a mobile phone. In 2025 India\u2019s UPI processed 228 billion transactions and Brazil\u2019s Pix about 80 billion, roughly 374 per resident.",
+    "Cross-border payments remain expensive: global remittances averaged 6.36 percent in the third quarter of 2025, more than double the UN target of 3 percent, while digital-only operators already reach 3.54 percent and banks 14.99 percent. Across ten chapters the monograph argues that the durable welfare gains come from interoperable real-time payment rails, portable consumer data, and lower-cost credit underwriting under activity-based supervision, not from speculative tokens or regulatory arbitrage."
+  ],
+  "findings": [
+    "The unit cost of U.S. financial intermediation has stayed near 2 percent of intermediated assets a year despite exponential growth in computing power (Philippon, 2015, 2016).",
+    "Global account ownership rose from 51 percent of adults in 2011 to 79 percent in 2024. Formal savings in developing economies reached 40 percent, up 16 percentage points since 2021. About 1.3 billion adults remain unbanked, and nearly 900 million of them own a mobile phone (Global Findex 2025).",
+    "India\u2019s UPI processed 228 billion transactions in 2025. Brazil\u2019s Pix handled about 80 billion, roughly 374 per resident.",
+    "The average cost of sending a remittance was 6.36 percent in the third quarter of 2025. Digital-only operators averaged 4.59 percent, and 3.54 percent on some corridors, against 14.99 percent at banks (World Bank RPW).",
+    "The largest durable gains come from interoperable fast-payment rails, open-banking data portability, and cheaper credit underwriting paired with activity-based supervision, rather than from speculative tokens or regulatory arbitrage."
+  ],
+  "keywords": [
+    "financial technology economics",
+    "financial intermediation costs",
+    "financial inclusion",
+    "fast payment systems",
+    "remittances",
+    "BigTech credit",
+    "algorithmic underwriting",
+    "open banking",
+    "tokenization and stablecoins",
+    "activity-based regulation"
+  ],
+  "jelCodes": [
+    "G21",
+    "G23",
+    "G28",
+    "O16",
+    "F24",
+    "E42"
+  ],
+  "jelNote": "Banks and depository institutions; non-bank financial institutions; financial regulation; financial markets and development; remittances; monetary systems.",
+  "method": "Synthesis of the intermediation-cost literature (Philippon, 2015, 2016), the World Bank Global Findex 2025 and Remittance Prices Worldwide, official fast-payment statistics for UPI and Pix, and the 2026 BIS and IMF assessments of tokenization, stablecoins, and activity-based regulation. The ten chapters connect those benchmarks to market structure in FinTech and BigTech credit, algorithmic underwriting, open banking, and competition policy.",
+  "contents": [
+    "Executive Summary and FinTech Economics Scorecard",
+    "1. The Stubborn 2% Cost and Unbundling of Financial Intermediation",
+    "2. Global Financial Inclusion and the Connected Unbanked",
+    "3. Fast Payment Systems: UPI, Pix, and Instant Clearing Rails",
+    "4. Cross-Border Payments, Remittances, and Correspondent Friction",
+    "5. FinTech versus BigTech Credit: Data, Collateral, and Market Structure",
+    "6. Algorithmic Underwriting, Digital Footprints, and Lending Fairness",
+    "7. Neobanks, Regulatory Arbitrage, and Buy-Now-Pay-Later",
+    "8. Open Banking Economics and Consumer Data Portability",
+    "9. Tokenization, Stablecoins, CBDCs, and Unified Ledgers",
+    "10. Activity-Based Regulation and Competition Policy Playbook",
+    "References and Publication Colophon"
+  ],
+  "doi": "10.5281/zenodo.25343117",
+  "license": "CC BY 4.0"
+}
