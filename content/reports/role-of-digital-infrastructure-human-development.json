@@ -1,0 +1,51 @@
+{
+  "slug": "role-of-digital-infrastructure-human-development",
+  "number": "HH-2026-107",
+  "title": "The Role of Digital Infrastructure in Accelerating Human Development",
+  "subtitle": "An empirical assessment of broadband connectivity, digital public infrastructure, financial inclusion, causal welfare outcomes, compute concentration, governance safeguards, and financing strategies for universal meaningful access through 2035",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "language": "en",
+  "pdf": "role-of-digital-infrastructure-human-development.pdf",
+  "pages": 21,
+  "dek": "A 21-page empirical assessment of broadband connectivity, digital public infrastructure (DPI), financial inclusion, causal welfare outcomes, compute concentration, and financing strategies for universal meaningful access through 2035.",
+  "topics": [
+    "Technology & Innovation",
+    "AI & Digital Economy",
+    "Development Finance",
+    "Global Convergence"
+  ],
+  "abstract": [
+    "Over the past two decades, digital connectivity has evolved from a discretionary commercial service into core economic and civic infrastructure comparable to electrification, paved roads, and piped water. According to the International Telecommunication Union (ITU, November 2026), 6.3 billion people—76% of humanity—are now online, leaving roughly 2.0 billion unconnected. Yet headline internet-use counts obscure a deeper structural transformation: the primary barrier to global inclusion is no longer signal absence, but affordability, device cost, digital literacy, and relevant local services.",
+    "Where basic connectivity is paired with interoperable digital public infrastructure (DPI)—verifiable digital identity, open real-time payments (India's UPI at 241.6B annual transactions; Brazil's Pix at 57B), and consent-based data exchange—developmental gains compound rapidly. Synthesizing peer-reviewed causal evaluations, Global Findex 2025, and IEA compute-energy data, this 21-page monograph outlines financing, governance, and sequencing strategies for universal meaningful access through 2035."
+  ],
+  "findings": [
+    "The mobile coverage gap shrank from 19% (2015) to 3% (2025), yet 38% of humanity (3.1B–3.4B people) remains trapped in the usage gap due to handset prices, data costs, and skills deficits.",
+    "Interoperable DPI platforms—India's UPI (241.6B txns/yr), Brazil's Pix (57B txns/yr), and Estonia's X-Road—lower marginal transaction costs near zero and crowd in private innovation.",
+    "Peer-reviewed causal studies show submarine cables lifted African employment probabilities by 6.9%–13.2% (Hjort & Poulsen, 2019), M-Pesa lifted 194,000 Kenyan households out of extreme poverty (Suri & Jack, 2016), and biometric Smartcards cut G2P leakage by 41% (Muralidharan et al., 2016).",
+    "Physical compute is sharply concentrated: the U.S. hosts 5,427 data centers (>10x Germany's 529) and ~540 kWh/person of data-center electricity vs. <1 kWh/person across Africa (IEA, 2025)."
+  ],
+  "keywords": [
+    "digital infrastructure",
+    "digital public infrastructure",
+    "financial inclusion",
+    "meaningful connectivity",
+    "human development",
+    "compute divide",
+    "clean economic convergence"
+  ],
+  "jelCodes": [
+    "O33",
+    "O16",
+    "O18",
+    "H54",
+    "L96"
+  ],
+  "doi": "10.5281/zenodo.25326530",
+  "license": "CC BY 4.0"
+}
