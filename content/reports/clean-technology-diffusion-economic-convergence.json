@@ -1,0 +1,74 @@
+{
+  "slug": "clean-technology-diffusion-economic-convergence",
+  "number": "HH-2026-109",
+  "title": "How Clean Technology Diffusion Can Accelerate Sustainable Economic Convergence Across Developing and Emerging Economies",
+  "subtitle": "Unconditional Convergence, Wright\u2019s Law, Fossil-Import Relief, E-Mobility Leapfrogging, Blended-Finance WACC Compression, Critical-Mineral Value Addition, and EU CBAM Competitiveness",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "language": "en",
+  "pdf": "clean-technology-diffusion-economic-convergence.pdf",
+  "pages": 22,
+  "dek": "A 22-page monograph on how modular clean technology can bend income-convergence curves: clean electricity met all 2025 demand growth, renewables overtook coal at 33.8%, Africa\u2019s electric two-wheeler sales rose more than 80-fold, and yet capital costs, not hardware prices, now decide who catches up.",
+  "topics": [
+    "Development Finance",
+    "Energy Transition",
+    "Technology & Innovation",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "For decades, poor economies failed to close the income gap with advanced nations unconditionally, even as capital, goods, and blueprints crossed borders. Since the mid-1990s, lower- and middle-income economies have entered a modest era of unconditional convergence (Patel, Sandefur and Subramanian, 2021; Kremer, Willis and You, 2022). Fossil-intensive growth still imposes volatile oil and LNG import bills, urban air-pollution mortality, fragile trade balances, and exposure to border carbon adjustments on energy-importing developing countries.",
+    "Clean technology diffusion changes that calculus. In 2025 clean electricity growth met more than 100 percent of the 849 TWh rise in global power demand, fossil generation fell 0.2 percent, and renewables reached 33.8 percent of global output, overtaking coal at 33.0 percent for the first time (Ember, 2026). Global energy investment is projected at $3.4 trillion in 2026, with clean spending roughly double fossil (IEA, 2026). Africa\u2019s electric two-wheeler sales reached about 70,000 units in 2025, more than 80 times the start-of-decade volume, and India and China account for over 90 percent of global three-wheeler volume.",
+    "The monograph traces ten channels from diffusion to convergence: leapfrogging theory, adoption lags and directed technical change, fossil-import relief, tunneling through the Environmental Kuznets Curve, electric mobility, blended finance and the cost of capital, critical-mineral value addition, EU CBAM exposure, grid and institutional absorption, and a sequenced 2026\u20132035 policy playbook. Its central result is that cheap clean hardware does not by itself guarantee catch-up growth. Africa ($110 billion) and Southeast Asia ($105 billion) still lag China ($940 billion) and the United States ($615 billion) in clean-energy investment because of cost-of-capital spreads, so convergence depends on low-cost blended finance, solvent utilities, open trade in clean equipment, and credible local absorption institutions."
+  ],
+  "findings": [
+    "Renewables supplied 33.8 percent of global electricity in 2025 and overtook coal (33.0 percent) for the first time. Clean power met all of the 849 TWh rise in demand, and solar alone supplied 75 percent of it, +636 TWh (Ember, 2026).",
+    "Global energy investment is projected at $3.4 trillion in 2026 (+5 percent), and clean-transition spending reached a record $2.3 trillion in 2025, about twice fossil spending (IEA WEI 2026; BNEF 2026).",
+    "India\u2019s fossil power generation fell 52 TWh (3.3 percent) in 2025 as solar and wind grew. Electric vehicles avoided 1.7 million barrels of oil a day in 2025, on track for about 5 million by 2030 (IEA, 2026).",
+    "Electric three-wheelers are over a quarter of the global market, with India and China above 90 percent of volume. Africa\u2019s electric two-wheeler sales reached about 70,000 units in 2025, more than 80 times the volume at the start of the decade.",
+    "Capital cost, not hardware price, is the binding constraint: Africa ($110 billion) and Southeast Asia ($105 billion) trail China ($940 billion) and the U.S. ($615 billion) in clean-energy investment because of WACC spreads.",
+    "Mineral processing is concentrated: the top refiner holds 72 percent of the market (up from 70 percent in 2023) and over 95 percent of LFP cathodes (IEA, 2026). EU CBAM exposure is below 0.1 percent of GDP for most low- and middle-income countries, concentrated in Mozambique, Ukraine, Egypt, and India (World Bank, 2025)."
+  ],
+  "keywords": [
+    "clean technology diffusion",
+    "economic convergence",
+    "Wright's Law",
+    "fossil import relief",
+    "Environmental Kuznets Curve",
+    "electric two- and three-wheelers",
+    "blended finance and WACC",
+    "critical minerals",
+    "EU CBAM",
+    "emerging and developing economies"
+  ],
+  "jelCodes": [
+    "O33",
+    "O47",
+    "Q43",
+    "Q56",
+    "F63",
+    "O16"
+  ],
+  "jelNote": "Technological change; measurement of economic growth and convergence; energy and the macroeconomy; environment and development; economic impacts of globalization; financial markets and development.",
+  "method": "Synthesis of the convergence literature (Patel, Sandefur and Subramanian, 2021; Kremer, Willis and You, 2022) with 2025\u20132026 institutional data: IEA World Energy Investment, Global EV Outlook and Critical Minerals Outlook; Ember Global Electricity Review 2026; BNEF; and World Bank estimates of CBAM exposure and carbon pricing. Figure 1 is an illustrative stylization of convergence paths, not a forecast.",
+  "contents": [
+    "Executive Summary and Clean-Tech Convergence Scorecard",
+    "1. Unconditional Convergence and the Clean-Tech Leapfrogging Hypothesis",
+    "2. Technology Diffusion, Adoption Lags, and Directed Technical Change",
+    "3. Energy Access, Fossil-Import Relief, and Macroeconomic Stability",
+    "4. Tunneling Through the Environmental Kuznets Curve",
+    "5. E-Mobility Leapfrogging: Two- and Three-Wheelers in EMDEs",
+    "6. Blended Finance, FX Risk, and Closing the EMDE WACC Gap",
+    "7. Critical Minerals and Green Industrial Value-Addition",
+    "8. EU CBAM Exposure, Carbon Trade, and Industrial Competitiveness",
+    "9. Institutional Readiness, Grids, and Absorption Bottlenecks",
+    "10. Integrated Policy Playbook for Clean-Tech Convergence (2026\u20132035)",
+    "References and Publication Colophon"
+  ],
+  "doi": "10.5281/zenodo.25360753",
+  "license": "CC BY 4.0"
+}
