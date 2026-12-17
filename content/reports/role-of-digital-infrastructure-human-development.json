@@ -47,5 +47,57 @@
     "L96"
   ],
   "doi": "10.5281/zenodo.25326530",
-  "license": "CC BY 4.0"
+  "license": "CC BY 4.0",
+  "contents": [
+    {
+      "section": "1",
+      "title": "Foundations: Digital Infrastructure as a Capability Enabler",
+      "pages": "4"
+    },
+    {
+      "section": "2",
+      "title": "The Global Connectivity Divide: Coverage, Usage, and Quality",
+      "pages": "6"
+    },
+    {
+      "section": "3",
+      "title": "Submarine Cables, Last-Mile Backbones, and the Compute Divide",
+      "pages": "8"
+    },
+    {
+      "section": "4",
+      "title": "Digital Public Infrastructure (DPI): Identity, Payments, and Data Exchange",
+      "pages": "10"
+    },
+    {
+      "section": "5",
+      "title": "Mobile Money and the Financial Inclusion Revolution",
+      "pages": "12"
+    },
+    {
+      "section": "6",
+      "title": "Causal Evidence on Economic Welfare and Employment",
+      "pages": "14"
+    },
+    {
+      "section": "7",
+      "title": "Human Development Outcomes: Health, Education, and State Capacity",
+      "pages": "16"
+    },
+    {
+      "section": "8",
+      "title": "Governance, Privacy, Cybersecurity, and Civic Trust",
+      "pages": "18"
+    },
+    {
+      "section": "9",
+      "title": "Financing Universal Meaningful Connectivity Through 2035",
+      "pages": "19"
+    },
+    {
+      "section": "10",
+      "title": "Policy Architecture for Human-Centered Digital Infrastructure",
+      "pages": "20"
+    }
+  ]
 }
