@@ -1,0 +1,71 @@
+{
+  "slug": "h-heuristics-taxonomy-of-independent-economic-terms-and-research-fields",
+  "number": "HH-2026-110",
+  "title": "H Heuristics Taxonomy of Independent Economic Terms and Research Fields",
+  "subtitle": "Empirical Audit, Domain Architecture, Portal Co-Occurrence Network, and Legacy Classification Crosswalk",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "language": "en",
+  "pdf": "h-heuristics-taxonomy-of-independent-economic-terms-and-research-fields.pdf",
+  "pages": 26,
+  "dek": "An audit of 118 economic terms and research fields across seven domains: 40 originated, 71 formalized and 7 developed, with a crosswalk to JEL codes and OECD Frascati fields.",
+  "topics": [
+    "Institutions & Governance",
+    "Technology & Innovation",
+    "Development Finance"
+  ],
+  "abstract": [
+    "Legacy economic classification standards, anchored by the American Economic Association's JEL system and the OECD's Frascati Manual, were built for mid-twentieth-century disciplinary boundaries. They index monetary policy, industrial organization and trade theory cleanly, but struggle with emerging cross-domain constructs that link clean-energy learning curves, artificial-intelligence diffusion, blended development finance and systemic polycrisis resilience.",
+    "This monograph documents and audits the H Heuristics Taxonomy of Independent Economic Terms and Research Fields (dataset HX-2026-103, snapshot 18 December 2026). The corpus holds 118 active entries across seven domains: Clean & Energy (26), Polycrisis & Adaptation (19), Finance & Capital (19), Development & Access (19), AI & Digital (18), Diffusion & Innovation (15) and Hypotheses (2). A three-tier novelty rubric classifies 40 entries as Originated (33.9 percent), 71 as Formalized (60.2 percent) and 7 as Developed (5.9 percent).",
+    "An independent re-evaluation downgraded three prior entries from Originated to Formalized after close prior constructs were found, live phrase-checked 24 high-risk terms and scanned 722 items across six machine-readable portal feeds. The report closes with a crosswalk to JEL codes and Frascati fields, governance and versioning rules, a 34-candidate watch list, and a complete 118-entry appendix."
+  ],
+  "findings": [
+    "The taxonomy holds 118 active entries: 96 from the earlier Full Glossary plus 22 platform additions, in seven domains. Clean & Energy is the largest (26 entries).",
+    "Novelty split is 40 Originated (33.9%), 71 Formalized (60.2%) and 7 Developed (5.9%). Polycrisis & Adaptation is the most original domain, with 68.4% of its entries Originated.",
+    "Three entries were downgraded from Originated to Formalized after close prior constructs were identified: Development Multiplier Economics, Development Optimization Economics and Energy Access Economics.",
+    "Evidence is tiered: 82 entries (69.5%) inherit a five-database audit (OpenAlex, DataCite, Crossref, arXiv, HAL), 24 (20.3%) carry live web phrase-checks, and 12 (10.2%) remain provisional.",
+    "34 further candidates sit on a deferred watch list awaiting standalone audit, and every count, table and chart in the report is derived from the source dataset."
+  ],
+  "keywords": [
+    "economic taxonomy",
+    "knowledge organization",
+    "JEL classification",
+    "Frascati Manual",
+    "research fields",
+    "terminology audit",
+    "controlled vocabulary",
+    "clean energy economics",
+    "polycrisis economics",
+    "technology diffusion"
+  ],
+  "jelCodes": [
+    "B41",
+    "A12",
+    "O30",
+    "Q01"
+  ],
+  "jelNote": "Economic methodology; relation of economics to other disciplines; innovation and technological change; sustainable development.",
+  "method": "Audit of a 118-entry dataset (three sheets: Dataset, Summary, Method & Legend). Novelty is graded on a three-tier rubric (Originated, Formalized, Developed) using five-database searches (OpenAlex, DataCite, Crossref, arXiv, HAL), 24 live web phrase-checks, and a scan of 722 items from six portal feeds, then crosswalked to JEL codes and OECD Frascati fields. Classifications are judgments under that rubric, not a count of prior-art searches.",
+  "contents": [
+    "Executive Summary and Corpus Audit Dashboard",
+    "1. Rationale for an Independent Economic Taxonomy",
+    "2. Corpus Architecture, Schema and Re-Evaluation Methodology",
+    "3. Clean & Energy Domain (26 Entries)",
+    "4. Polycrisis & Adaptation Domain (19 Entries)",
+    "5. Finance & Capital Domain (19 Entries)",
+    "6. Development & Access and Hypotheses (21 Entries)",
+    "7. AI & Digital and Diffusion & Innovation (33 Entries)",
+    "8. Cross-Domain Network, Portal Co-Occurrence and Structure",
+    "9. Comparative Crosswalk With Legacy Classifications",
+    "10. Governance, Versioning, Watch List and Applications",
+    "Appendix A: Complete 118-Entry Reference Catalog",
+    "External Scholarly References and Methodological Note"
+  ],
+  "doi": "10.5281/zenodo.25393256",
+  "license": "CC BY 4.0"
+}
