@@ -1,0 +1,74 @@
+{
+  "slug": "h-heuristics-framework-for-the-21st-century",
+  "number": "HH-2026-111",
+  "title": "The H Heuristics Framework for the 21st Century",
+  "subtitle": "Humanity's Demographic, Economic, Environmental and Technological Trajectory Through 2100",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-19",
+  "updated": "2026-12-19",
+  "language": "en",
+  "pdf": "h-heuristics-framework-for-the-21st-century.pdf",
+  "pages": 24,
+  "dek": "A 24-page monograph integrating five interacting transformations (demographic redistribution, clean-energy convergence, uneven AI diffusion, compounding environmental exposure, and resilience finance) into one framework through 2100.",
+  "topics": [
+    "Systemic Risk",
+    "Demography & Migration",
+    "Technology & Innovation",
+    "Energy Transition"
+  ],
+  "abstract": [
+    "Conventional global forecasting analyzes the major 21st-century trends in silos: demographers model population pyramids, macroeconomists project GDP catch-up, technologists debate AI productivity, climate scientists map thermal thresholds, and financiers price sovereign debt. Humanity experiences these forces together. This monograph argues that the 21st century will be defined by a redistribution of humanity, economic capacity, technological advancement and environmental vulnerability, and integrates five interacting transformations into a single analytical framework through 2100.",
+    "The five transformations are demographic redistribution, with world population peaking near 10.3 billion in the mid-2080s and Africa rising from 1.58 billion (19.1 percent) in 2026 to about 3.81 billion (37.5 percent) by 2100 (UN DESA WPP 2024); emerging-economy convergence on cheaper clean energy, with more than 90 percent of utility-scale renewable plants commissioned in 2025 undercutting the cheapest new fossil alternative (IRENA, July 2026); uneven diffusion of AI and digital infrastructure, with about 2.0 billion people still offline in 2026 (ITU); compounding environmental exposure; and resilience finance and institutional adaptation.",
+    "The report covers the integrated architecture, Africa's demographic century, diaspora corridors and remittances, environmental exposure, green convergence and cost-curve mechanics, AI and digital diffusion, polycrisis pathways, resilience and risk-finance architecture, institutional adaptation, and a 2030-2100 milestone and governance matrix. It rests on 36 external references with no self-citations."
+  ],
+  "findings": [
+    "UN DESA's World Population Prospects 2024 projects world population peaking near 10.3 billion in the mid-2080s and easing to 10.2 billion in 2100. Africa grows from 1.58 billion in 2026 (19.1 percent of humanity, median age 19.5) to about 3.81 billion by 2100 (37.5 percent).",
+    "Remittances to low- and middle-income countries were an estimated $685 billion in 2024, larger than foreign direct investment and official development assistance combined.",
+    "IRENA's July 2026 assessment finds more than 90 percent of utility-scale renewable plants commissioned in 2025 undercut the cheapest new fossil alternative (solar PV at $44/MWh, onshore wind at $33/MWh), avoiding $480 billion in fossil-fuel expenditure.",
+    "About 6.3 billion people are online in 2026 and roughly 2.0 billion remain offline (ITU); the IMF's AI Preparedness Index across 174 economies shows deep readiness divides.",
+    "Air pollution killed 6.7 million people in 2023 (WHO), 25 countries face extremely high water stress (WRI), and 1 to 3 billion people risk leaving the historical human climate niche over the next half-century (Xu et al., 2020).",
+    "Resilience finance must scale sharply: a modeled $310 billion a year adaptation requirement by 2035 (UNEP), alongside universal electricity ($30 billion a year), clean cooking ($8 billion) and food-system transformation ($300-400 billion)."
+  ],
+  "keywords": [
+    "21st century trajectory",
+    "demographic redistribution",
+    "Africa population",
+    "green economic convergence",
+    "AI diffusion",
+    "environmental exposure",
+    "polycrisis",
+    "resilience finance",
+    "remittances",
+    "long-horizon development"
+  ],
+  "jelCodes": [
+    "J11",
+    "O11",
+    "O33",
+    "Q54",
+    "F24"
+  ],
+  "jelNote": "Demographic trends and projections; macroeconomic analyses of economic development; technological change; climate and the environment; remittances.",
+  "method": "Synthesis of 36 external scholarly and institutional sources through December 2026, including UN DESA World Population Prospects 2024, IRENA Renewable Power Generation Costs (July 2026), ITU, the IMF AI Preparedness Index, WHO, WRI Aqueduct 4.0, UNEP Adaptation Gap Report, and Xu et al. (2020). The framework is an analytical integration, not a forecasting model.",
+  "contents": [
+    "Executive Summary and Contents",
+    "Overview: Methodology, Reference Status and Century-Scale Analytical Scope",
+    "1. The Five-Transformation Integrated Century Architecture",
+    "2. Global Population Redistribution and Africa's Demographic Century",
+    "3. Diaspora Corridors, Remittances and Mixed-Ancestry Demographic Shifts",
+    "4. Environmental Exposure: Air Pollution, Water Stress and Thermal Niches",
+    "5. Emerging-Economy Green Convergence and Cost-Curve Mechanics",
+    "6. Uneven AI, Digital Infrastructure and Technology Diffusion",
+    "7. Interconnected Polycrisis Pathways and Systemic Vulnerability",
+    "8. Resilience and Risk-Finance Architecture (Debt, Catastrophe, Food, Energy)",
+    "9. Institutional Adaptation and Optimizing Humanity's Trajectory to 2100",
+    "10. Strategic Synthesis, 2030-2100 Milestones and Governance Matrix",
+    "References and Publication Colophon"
+  ],
+  "doi": "10.5281/zenodo.25431188",
+  "license": "CC BY 4.0"
+}
