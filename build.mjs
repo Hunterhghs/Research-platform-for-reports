@@ -154,15 +154,14 @@ function citations(r) {
   const doi = doiUrl(r);
   const locator = doi || r.absUrl;   // a DOI is the stabler citation target
   return {
-    APA: `${authorsApa} (${y}). ${r.title} (${config.series} No. ${r.number}). ${config.publisher}. ${locator}`,
-    Chicago: `${authorsChi}. "${r.title}." ${config.series} ${r.number}. ${config.publisher}, ${y}. ${locator}.`,
+    APA: `${authorsApa} (${y}). ${r.title} (${config.series}). ${config.publisher}. ${locator}`,
+    Chicago: `${authorsChi}. "${r.title}." ${config.series}. ${config.publisher}, ${y}. ${locator}.`,
     BibTeX: [
       `@techreport{${key},`,
       `  title       = {${r.title}},`,
       `  author      = {${r.authors.join(' and ')}},`,
       `  institution = {${config.publisher}},`,
       `  type        = {${config.series}},`,
-      `  number      = {${r.number}},`,
       `  year        = {${y}},`,
       `  month       = {${MONTHS[Number(r.published.slice(5, 7)) - 1].toLowerCase().slice(0, 3)}},`,
       ...(r.doi ? [`  doi         = {${r.doi.replace(/^https?:\/\/doi\.org\//, '')}},`] : []),
@@ -274,7 +273,6 @@ function entry(r) {
     (r.title + ' ' + r.dek + ' ' + r.keywords.join(' ') + ' ' + r.topics.join(' ')).toLowerCase()
   )}">
   <div class="entry__meta">
-    <span class="ref">${esc(r.number)}</span>
     <time datetime="${r.published}">${fmtDate(r.published)}</time>
     <span class="entry__spec">${r.pages} pp · PDF</span>
   </div>
@@ -299,7 +297,7 @@ function pageHome(reports, topics) {
     <p class="hero__lede">H Heuristics publishes long-form analytical reports on systemic risk, climate resilience, development finance, and the energy transition — written for the people who have to decide what to build, fund, and sequence first.</p>
     <p class="hero__actions">
       <a class="btn btn--primary" href="/reports/">Browse the reports</a>
-      <a class="btn" href="${lead.url}">Latest: ${esc(lead.number)}</a>
+      <a class="btn" href="${lead.url}">Latest report</a>
     </p>
   </div>
 </section>
@@ -309,7 +307,6 @@ function pageHome(reports, topics) {
     <div class="sec-head"><h2 class="sec-head__h">Latest report</h2><span class="sec-head__rule"></span></div>
     <article class="feature">
       <div class="feature__meta">
-        <span class="ref">${esc(lead.number)}</span>
         <time datetime="${lead.published}">${fmtDate(lead.published)}</time>
         <span class="entry__spec">${lead.pages} pp · ${fmtBytes(lead.bytes)}</span>
       </div>
@@ -486,7 +483,6 @@ ${r.authors.map((a) => `<meta name="citation_author" content="${esc(surnameFirst
 <meta name="citation_publication_date" content="${scholarDate(r.published)}">
 <meta name="citation_online_date" content="${scholarDate(r.published)}">
 <meta name="citation_technical_report_institution" content="${esc(config.publisher)}">
-<meta name="citation_technical_report_number" content="${esc(r.number)}">
 <meta name="citation_publisher" content="${esc(config.publisher)}">
 <meta name="citation_language" content="${r.language}">
 <meta name="citation_keywords" content="${esc(r.keywords.join('; '))}">
@@ -522,7 +518,6 @@ ${r.topics.map((t) => `<meta property="article:tag" content="${esc(t)}">`).join(
     name: r.title,
     abstract: abstractText,
     description: r.dek,
-    reportNumber: r.number,
     datePublished: r.published,
     dateModified: r.updated,
     inLanguage: r.language,
@@ -560,9 +555,9 @@ ${r.topics.map((t) => `<meta property="article:tag" content="${esc(t)}">`).join(
 <div class="paper__top">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a><span>/</span><a href="/reports/">Reports</a><span>/</span><span aria-current="page">${esc(r.number)}</span>
+      <a href="/">Home</a><span>/</span><a href="/reports/">Reports</a><span>/</span><span aria-current="page">${esc(r.title)}</span>
     </nav>
-    <p class="eyebrow">${esc(config.series)} · ${esc(r.number)}</p>
+    <p class="eyebrow">${esc(config.series)}</p>
     <h1 class="paper__title">${esc(r.title)}</h1>
     ${r.subtitle ? `<p class="paper__subtitle">${esc(r.subtitle)}</p>` : ''}
     <p class="paper__dek">${esc(r.dek)}</p>
@@ -642,7 +637,6 @@ ${r.topics.map((t) => `<meta property="article:tag" content="${esc(t)}">`).join(
       <h2 class="railcard__h">Details</h2>
       <dl class="deflist">
         <dt>Series</dt><dd>${esc(config.series)}</dd>
-        <dt>Number</dt><dd class="tabular">${esc(r.number)}</dd>
         <dt>Published</dt><dd><time datetime="${r.published}">${fmtDate(r.published)}</time></dd>
         <dt>Author</dt><dd>${r.authors.map(esc).join(', ')}</dd>
         <dt>Publisher</dt><dd>${esc(config.publisher)}</dd>
@@ -814,9 +808,7 @@ ${reports
     <dc:creator>${esc(r.authors.join(', '))}</dc:creator>
 ${r.topics.map((t) => `    <category>${esc(t)}</category>`).join('\n')}
     <description>${esc(r.dek)}</description>
-    <content:encoded><![CDATA[<p><strong>${esc(
-      r.number
-    )}</strong> · ${r.pages} pages</p>${r.abstract.map((p) => `<p>${plain(p)}</p>`).join('')}<p><a href="${
+    <content:encoded><![CDATA[<p><strong>${fmtDate(r.published)}</strong> · ${r.pages} pages</p>${r.abstract.map((p) => `<p>${plain(p)}</p>`).join('')}<p><a href="${
       r.pdfAbsUrl
     }">Download the PDF</a></p>]]></content:encoded>
   </item>`
@@ -837,7 +829,6 @@ function metadataJson(reports) {
       generated: new Date().toISOString(),
       count: reports.length,
       reports: reports.map((r) => ({
-        number: r.number,
         slug: r.slug,
         title: r.title,
         authors: r.authors,
