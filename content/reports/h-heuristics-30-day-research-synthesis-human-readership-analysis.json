@@ -1,0 +1,68 @@
+{
+  "slug": "h-heuristics-30-day-research-synthesis-human-readership-analysis",
+  "number": "HH-2026-114",
+  "title": "H Heuristics 30-Day Research Synthesis and Human Readership Analysis",
+  "subtitle": "Reconciled Cloudflare AI Crawl Control Telemetry, Google Generative AI Discovery, Multi-Pathway Human Readership, Bot-Deduction Auditing, and 2027 Forward Projections Across 51 Active Hostnames",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "language": "en",
+  "pdf": "h-heuristics-30-day-research-synthesis-human-readership-analysis.pdf",
+  "pages": 22,
+  "dek": "An empirical synthesis of 30 days of reconciled H Heuristics telemetry (Nov 22 – Dec 22, 2026) across 51 active hostnames: 61,760 exact catalogued AI and search crawler requests (95.9% clean 2xx), 6,181 verified human-AI interactions (2.34% blended Google Gen AI CTR), 15,181–37,125 human reads and AI-overview touchpoints, and 2027 forward projections.",
+  "topics": [
+    "AI & Discovery",
+    "Open-Access Research",
+    "Digital Infrastructure",
+    "Research Methodology"
+  ],
+  "abstract": [
+    "This report presents an empirical synthesis of thirty days of reconciled telemetry (November 22–December 22, 2026) across 51 active H Heuristics hostnames, with all 36 Cloudflare AI Crawl Control toggles disabled to permit open observation of machine and human discovery. Addressing how generative AI systems and human readers discover long-form research in an open-access environment, the study strictly separates exact catalogued traffic from estimated uncatalogued indexer volume while enforcing zero double-counting across crawler, chatbot, and direct-read layers. Catalogued AI and search crawlers generated 61,760 requests (95.9% clean 2xx delivery), led by AI Crawler traffic (25,430 requests; 41.2%) and Search Engine Crawler traffic (14,240 requests; 23.1%). ByteDance (10,640) and Google (10,470) dominated lab-level volume, together comprising 34.2% of catalogued crawler requests, while full-text PDF and document pulls reached 12,730 requests (20.6%). Uncatalogued /reports/* indexers added approximately 59,700 estimated requests, yielding total machine synthesis and ingestion of roughly 121,460 events.",
+    "Verified human-AI interactions totaled 6,181 exact events in the audit window (approximately 7,125 at 30-day pace), comprising 3,570 live chatbot interactions and 2,611 bot-free Google Generative AI impressions. The latter produced 61 clicks and a 2.34% blended click-through rate, approximately 2.6 times the classic Web 0.9% benchmark, with the United States accounting for 54.7% of impressions and Canada recording the highest national CTR at 5.49%. After deducting 72.0% bot traffic from 33,920 raw /reports/* pageviews, direct human visits are estimated at 9,000–30,000 per 30 days, producing total human reads and AI-overview touchpoints of 15,181–37,125 (midpoint ≈26,153). Grand total all-in events range from 133,071 to 155,015. Momentum indicators include +21.5% week-over-week AI crawl growth and +37.2% growth in /reports/* pageviews, supporting 2027 projections of 1.8–2.4 million catalogued crawl requests and 600,000–1.2 million strict synthesis plus human reads. Strategic implications emphasize institutional authority over display advertising, rigorous crawl-hygiene auditing—particularly Meta-ExternalAgent 4xx errors—and adoption of Cloudflare Web Analytics to complement AI Crawl Control telemetry."
+  ],
+  "findings": [
+    "Catalogued AI and search crawlers generated 61,760 exact requests (23.66 GB outbound, 95.85% clean 2xx delivery) across 51 hostnames with all 36 Cloudflare AI Crawl Control toggles disabled.",
+    "ByteDance (10,640; 17.2%) and Google (10,470; 17.0%) co-led catalogued lab volume (34.2% combined); full-text PDF and document pulls totaled 12,730 requests (20.6%).",
+    "Uncatalogued /reports/* indexers added ~59,700 estimated requests, bringing combined machine synthesis and ingestion to ~121,460 events.",
+    "Verified human-AI interactions totaled 6,181 exact events (3,570 live chatbots + 2,611 bot-free Google Generative AI impressions), with 61 clicks and a 2.34% blended CTR (2.6× classic Web 0.9%).",
+    "After a 72.0% bot deduction from 33,920 raw /reports/* pageviews, estimated direct human visits reach 9,000–30,000 per 30 days, yielding 15,181–37,125 human reads and AI-overview touchpoints (midpoint ≈26,153).",
+    "Week-over-week growth reached +21.47% for AI crawl activity and +37.2% for /reports/* pageviews, supporting 2027 projections of 1.8–2.4 million catalogued crawl requests."
+  ],
+  "keywords": [
+    "AI Crawl Control",
+    "Research Synthesis Telemetry",
+    "Google Generative AI",
+    "AI Overviews",
+    "Human Readership",
+    "Bot Deduction Audit",
+    "Open-Access Publishing",
+    "Multi-Pathway Discovery",
+    "Cloudflare Analytics",
+    "H Heuristics"
+  ],
+  "jelCodes": [
+    "C81",
+    "L86",
+    "O33",
+    "A14",
+    "Z00"
+  ],
+  "jelNote": "Methodology for collecting, estimating, and organizing data; Internet services; technological change; sociology of economics.",
+  "method": "30-day reconciled telemetry synthesis (Nov 22 – Dec 22, 2026) combining Cloudflare AI Crawl Control logs (61,760 requests, 23.66 GB) and Google Search Console Generative AI impressions/clicks with a zero-double-counting bot-deduction methodology.",
+  "contents": [
+    "S01 Executive Summary & Core Findings (2 pp.)",
+    "S02 Telemetry Infrastructure and Crawler Taxonomy (3 pp.)",
+    "S03 AI Labs, User Agents, and Content Targeting (3 pp.)",
+    "S04 Verified Human-AI Interactions and Generative AI Discovery (3 pp.)",
+    "S05 Direct Human Readership and Multi-Pathway Discovery (3 pp.)",
+    "S06 Momentum, Growth Trends, and 2027 Projections (3 pp.)",
+    "S07 Recommendations, Limitations, and Scholarly Context (3 pp.)",
+    "REF References & Verified Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25585065",
+  "license": "CC BY 4.0"
+}
