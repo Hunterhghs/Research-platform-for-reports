@@ -91,12 +91,13 @@ function loadReports() {
     .map((r) => {
       const pdfPath = path.join(ROOT, 'public/pdf', r.pdf);
       if (!fs.existsSync(pdfPath)) throw new Error(`Missing PDF for "${r.slug}": public/pdf/${r.pdf}`);
+      const pdfSuffix = r.pdfVersion ? `?v=${encodeURIComponent(r.pdfVersion)}` : '';
       return {
         ...r,
         url: `/reports/${r.slug}/`,
         absUrl: `${SITE}/reports/${r.slug}/`,
-        pdfUrl: `/pdf/${r.pdf}`,
-        pdfAbsUrl: `${SITE}/pdf/${r.pdf}`,
+        pdfUrl: `/pdf/${r.pdf}${pdfSuffix}`,
+        pdfAbsUrl: `${SITE}/pdf/${r.pdf}${pdfSuffix}`,
         bytes: fs.statSync(pdfPath).size,
       };
     })
@@ -898,7 +899,7 @@ function build() {
 /pdf/*
   Content-Type: application/pdf
   Content-Disposition: inline
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=3600, must-revalidate
   X-Robots-Tag: all
 
 /feed.xml

@@ -12,6 +12,7 @@
   "updated": "2026-12-23",
   "language": "en",
   "pdf": "h-heuristics-30-day-research-synthesis-human-readership-analysis.pdf",
+  "pdfVersion": "1.1",
   "pages": 22,
   "dek": "An empirical synthesis of 30 days of reconciled H Heuristics telemetry (Nov 22 – Dec 22, 2026) across 51 active hostnames: ~144,043 most-likely all-in events (133,071–155,015), ~121,460 machine synthesis and ingestion requests (61,760 exact catalogued), ~26,153 human reads and AI-overview touchpoints, and 2027 forward projections.",
   "topics": [
