@@ -1,0 +1,73 @@
+{
+  "slug": "hunter-variant-hypothesis-global-variant-matrix",
+  "number": "HH-2026-115",
+  "title": "The Hunter Variant Hypothesis and the Global Variant Matrix",
+  "subtitle": "Recurring Human Archetypes, Hybrid Resemblance, Genetics, and the Distribution of Human Appearance",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "language": "en",
+  "pdf": "hunter-variant-hypothesis-global-variant-matrix.pdf",
+  "pages": 27,
+  "dek": "Synthesizes the Hunter Variant Hypothesis, the companion brunette Lars Variant, and an eight-dimension Global Variant Matrix—explaining unrelated human facial resemblance through polygenic variation, hybrid partial-trait overlap (20–50%), perceptual error, algorithmic amplification, and a falsifiable, privacy-safe 18-month test protocol.",
+  "topics": [
+    "Human Perception",
+    "Phenotypic Variation",
+    "Research Methodology",
+    "AI & Discovery"
+  ],
+  "abstract": [
+    "Human facial resemblance across unrelated individuals is neither mystical duplication nor pure visual error: it emerges from the intersection of polygenic craniofacial constraints, continuous overlapping population variation, hybrid partial-trait recombination (20–50% overlap), and algorithmic visibility amplification. This 27-page monograph scales from a documented single-person baseline to a general, population-wide analytical framework across three structural levels.",
+    "At Level 1, the Hunter Variant Hypothesis anchors the inquiry on a fixed Northwestern European brunette reference baseline and proposes a provisional five-tier taxonomy (Types I–V) in which Type II Hybrids (20–50% composite trait overlap) form the observed majority rather than rare high-concordance duplicates. At Level 2, the brunette Lars Variant provides a distinct companion archetype (oval/balanced face, taller stature) to test cross-archetype discriminant validity. At Level 3, the Global Variant Matrix generalizes both case studies across eight continuous, non-essentialist dimensions spanning craniofacial geometry, pigmentation, styling, and demographic context.",
+    "Integrating cross-sex phenotypic overlap, media visibility recurrence versus true population recurrence, and digital confounding (exposure multipliers, homonym collision, and nearest-neighbor recommendation loops), the monograph anchors its biological claims in peer-reviewed genomics (White et al., 2021, 203 genome-wide significant loci; Joshi et al., 2022, shared genetic variants among unrelated look-alikes) and unfamiliar face-matching error rates (10–30%, Burton et al., 2010). It concludes with a six-step, pre-registered 18-month research protocol specifying explicit null-result falsification criteria and strict privacy safeguards forbidding the identification of private individuals."
+  ],
+  "findings": [
+    "Three-level architecture: scales from Level 1 (Hunter baseline archetype) and Level 2 (brunette Lars companion archetype) to Level 3 (an eight-dimension, non-essentialist Global Variant Matrix).",
+    "Type II Hybrid majority: combinatorial probability implies partial-trait overlaps (20–50% composite resemblance) vastly outnumber rare high-concordance (>65%) Type I matches.",
+    "Polygenic and developmental grounding: 203 genome-wide significant facial-shape loci (White et al., 2021) and shared SNPs among unrelated look-alikes (Joshi et al., 2022) interact with shared embryonic constraints.",
+    "Perceptual and digital confounders: unfamiliar face-matching error rates of 10–30% (Burton et al., 2010), media visibility skew, homonym collision, and recommender echo chambers amplify perceived recurrence.",
+    "Pre-registered 18-month protocol: specifies blinded crowd ratings (n ≥ 30/pair), internal-face masking, multi-model embeddings, explicit falsification thresholds (ICC < 0.60, silhouette < 0.05), and strict privacy rules."
+  ],
+  "keywords": [
+    "Hunter Variant Hypothesis",
+    "Global Variant Matrix",
+    "Lars Variant",
+    "Human Variant Hypothesis",
+    "Hybrid Resemblance",
+    "Facial Morphology",
+    "Polygenic Inheritance",
+    "Look-Alikes",
+    "Face Perception",
+    "Algorithmic Amplification",
+    "Phenotypic Variation",
+    "H Heuristics"
+  ],
+  "jelCodes": [
+    "Z00",
+    "A14",
+    "C81",
+    "L86"
+  ],
+  "jelNote": "General interdisciplinary research; sociology of knowledge; research methodology; digital platforms and search.",
+  "method": "Conceptual synthesis and literature integration across craniofacial genetics, perception science, computer vision, and network theory, paired with a six-step pre-registered empirical protocol and explicit falsification criteria.",
+  "contents": [
+    "Overview Executive Summary & Six Research Objectives (2 pp.)",
+    "S01 The Human Variant Phenomenon & Framework Lineage (2 pp.)",
+    "S02 The Hunter Variant Hypothesis & Baseline Archetype (2 pp.)",
+    "S03 Hybrid Variants & the 20–50% Resemblance Spectrum (2 pp.)",
+    "S04 The Lars Variant & Separable European Archetypes (2 pp.)",
+    "S05 From the European to the Global Variant Matrix (1 p.)",
+    "S06 Cross-Sex Phenotypic Overlap: Hunter’s Female Variants (2 pp.)",
+    "S07 The Recurring Cast & Alpha Variants (2 pp.)",
+    "S08 The Internet, Search Engines & Algorithmic Amplification (3 pp.)",
+    "S09 Genetics, Probability & Biological Constraints (3 pp.)",
+    "S10 Measuring & Mapping the Global Variant Matrix (2 pp.)",
+    "S11 Synthesis, 18-Month Research Roadmap & Bibliography (3 pp.)"
+  ],
+  "doi": "10.5281/zenodo.25618062",
+  "license": "CC BY 4.0"
+}
