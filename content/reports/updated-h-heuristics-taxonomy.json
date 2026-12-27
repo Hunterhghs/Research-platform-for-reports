@@ -1,0 +1,65 @@
+{
+  "slug": "updated-h-heuristics-taxonomy",
+  "number": "HH-2026-116",
+  "title": "The Updated H Heuristics Taxonomy: Independent Attribution Audit of 132 Economic Concepts and Subfields",
+  "subtitle": "Independent Attribution Audit of 132 Economic Concepts and Subfields Across Four Open-Access Research Portals",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "language": "en",
+  "pdf": "updated-h-heuristics-taxonomy.pdf",
+  "pages": 27,
+  "dek": "Independent attribution audit of 132 standalone economic concepts and subfields across four H Heuristics open-access research portals (1,230 reports)—applying exact-term prior-usage verification across 118 baseline terms and 14 newly published December 2026 fields (28 Originated, 66 Formalized, 38 Further Developed).",
+  "topics": [
+    "Institutions & Governance",
+    "Technology & Innovation",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This report presents an independent attribution audit of the Updated H Heuristics Taxonomy, conducted December 27, 2026, across four open-access research portals comprising 1,230 reports. The study addresses the core research question of how economic concepts and subfields should be attributed according to exact-term prior-usage verification, distinguishing between originated, formalized, and further-developed intellectual contributions. The audit encompasses 132 standalone concepts, terms, and economic subfields, anchored by a 118-concept baseline from HX-2026-103 and expanded by 14 newly published December 2026 portal fields. Methodologically, the taxonomy integrates AEA JEL classification standards, OpenAlex concept ontology, scientometric attribution tracking, and FAIR open-science principles to ensure reproducibility and permanent DOI citability.",
+    "Headline findings indicate a final distribution of 28 Originated concepts (21.2%), 66 Formalized concepts (50.0%), and 38 Further Developed concepts (28.8%). Forty reclassifications were executed: one upgrade (Polycrisis Resilience, Formalized to Originated), 13 tightenings from Originated to Formalized—including AI development, diffusion, finance, and productivity economics, and multiple clean energy subfields—and 26 tightenings from Formalized to Further Developed. The 14 newly integrated fields comprise nine Formalized concepts (e.g., Clean Energy Infrastructure Economics, Decarbonization Economics, Distributed Solar Economics) and five Further Developed concepts (e.g., Catastrophe Risk Finance, Food Security Finance, Sustainable Economic Convergence). These results validate the economic significance of clean energy transition subfields, contextualized by 2024 global clean energy investment of $2,000 billion versus $1,100 billion for fossil fuels, while grounding development finance and health economics applications in established literature such as Miguel and Kremer (2004). Policy implications emphasize the need for integrated frameworks addressing coupled climate, health, and economic risks, supported by CC BY 4.0 open-access publication enabling attribution, reuse, and annual re-audit cycles."
+  ],
+  "findings": [
+    "Final 132-concept distribution: 28 Originated (21.2%), 66 Formalized (50.0%), and 38 Further Developed (28.8%) across four open-access portals (1,230 reports).",
+    "Forty reclassifications executed: 1 upgrade (Polycrisis Resilience, Formalized → Originated), 13 tightenings (Originated → Formalized), and 26 tightenings (Formalized → Further Developed).",
+    "Fourteen December 2026 portal fields integrated: 9 Formalized (including Clean Energy Infrastructure Economics, Decarbonization Economics, Distributed Solar Economics) and 5 Further Developed (including Catastrophe Risk Finance and Food Security Finance).",
+    "Multi-standard grounding: aligns AEA JEL classification (~850 three-level codes), OpenAlex concept ontology (65,000 nodes; 250M+ works), and the 15 FAIR open-science principles.",
+    "Clean-transition validation: contextualizes clean energy subfields against 2024 global clean energy investment ($2,000B) versus fossil fuel investment ($1,100B) (IEA WEO 2025)."
+  ],
+  "keywords": [
+    "H Heuristics Taxonomy",
+    "Attribution Audit",
+    "Economic Subfields",
+    "Clean Economic Convergence",
+    "Polycrisis Resilience",
+    "Scientometrics",
+    "JEL Classification",
+    "OpenAlex",
+    "FAIR Principles",
+    "Open-Access Research"
+  ],
+  "jelCodes": [
+    "B41",
+    "O10",
+    "Q40",
+    "Q50"
+  ],
+  "jelNote": "Economic methodology and taxonomy; economic development; energy economics; environmental economics.",
+  "method": "Exact-term prior-usage verification audit across four open-access portals (1,230 reports), cross-checked against AEA JEL codes, OpenAlex concept ontology, and double-coded inter-coder reliability review.",
+  "contents": [
+    "S01 Executive Summary & Core Findings (2 pp.)",
+    "S02 Conceptual Framework and Scholarly Grounding (3 pp.)",
+    "S03 Audit Methodology and Portal Analysis (3 pp.)",
+    "S04 Reclassification Analysis: Upgrades and Tightenings (4 pp.)",
+    "S05 Clean Economic Convergence and Energy Transition Subfields (3 pp.)",
+    "S06 Development Economics, Health, and Resilience Applications (3 pp.)",
+    "S07 Architectural Synthesis and Open Science Implications (2 pp.)",
+    "S08 References and Supplementary Documentation (2 pp.)"
+  ],
+  "doi": "10.5281/zenodo.25695848",
+  "license": "CC BY 4.0"
+}
