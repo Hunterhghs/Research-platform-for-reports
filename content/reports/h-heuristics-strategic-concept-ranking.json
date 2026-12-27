@@ -1,0 +1,64 @@
+{
+  "slug": "h-heuristics-strategic-concept-ranking",
+  "number": "HH-2026-118",
+  "title": "H Heuristics Strategic Concept Ranking: Prioritizing High-Potential Economic Subfields for Century-Scale Impact",
+  "subtitle": "Prioritizing High-Potential Economic Subfields for Century-Scale Impact, Academic Canon Adoption, and Multilateral Policy Leverage",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "language": "en",
+  "pdf": "h-heuristics-strategic-concept-ranking.pdf",
+  "pages": 26,
+  "dek": "Five-dimension quantitative evaluation of the Top 33 highest-potential economic subfields out of 132 verified taxonomy concepts—weighted across Century-Scale Impact, Academic Credibility, Adoption Likelihood, Policy Relevance, and Economic Scale—led by Clean Cooking Economics (96.3) and Electrification Economics (96.2).",
+  "topics": [
+    "Institutions & Governance",
+    "Energy & Climate",
+    "Development Finance"
+  ],
+  "abstract": [
+    "The H Heuristics Strategic Concept Ranking (2026) addresses the core question of which economic subfields offer the highest potential for century-scale impact and mainstream institutional adoption. Drawing on a verified taxonomy of 132 concepts, this report presents a five-dimension quantitative evaluation of the Top 33 highest-potential economic subfields. The composite score (0–100) weights Century-Scale Impact (25%), Academic Credibility (25%), Adoption Likelihood (20%), Policy & Market Relevance (15%), and Economic Scale & Leverage (15%), anchored to subfield-entry criteria for mainstream economics and multilateral institutions.",
+    "Headline findings identify Clean Cooking Economics (#1, 96.3) and Electrification Economics (#2, 96.2) as Tier 2 flagship coinages, while Clean Economic Convergence (#30, 87.3) leads Tier 1 as the public umbrella brand and institutional synthesis anchor. Eight concepts are already indexed in Google AI Overviews crediting H Heuristics, signaling early academic adoption. The report analyzes three strategic portfolio archetypes—Flagship Coinage, Academic Subfield Wedge, and Institutional Synthesis Anchor—and recommends de-emphasizing apocalyptic or speculative labels in favor of solution-oriented terminology for mainstream outreach. Licensed CC BY 4.0, the ranking offers a reproducible, evidence-based framework for academic departments and multilateral institutions prioritizing long-run economic development."
+  ],
+  "findings": [
+    "Top-ranked subfields across 132 evaluated taxonomy concepts: Clean Cooking Economics (#1, 96.3), Electrification Economics (#2, 96.2), Clean Development Finance (#3, 95.3), The Clean Transition (#4, 94.9), and Green Transition Economics (#5, 94.7).",
+    "Tier 1 originated anchor: Clean Economic Convergence (#30, 87.3) leads Tier 1 as the public umbrella brand and institutional synthesis anchor alongside Clean Development Multipliers (#31, 87.1) and Clean Digital Finance (#33, 86.7).",
+    "Five-dimension composite scoring weights Century-Scale Impact (25%), Academic Credibility (25%), Adoption Likelihood (20%), Policy & Market Relevance (15%), and Economic Scale & Leverage (15%).",
+    "Early algorithmic visibility: 8 of the Top 33 concepts are already indexed in Google AI Overviews crediting H Heuristics.",
+    "Three-archetype deployment strategy: Flagship Coinage (14 concepts), Academic Subfield Wedge (12 concepts), and Institutional Synthesis Anchor (7 concepts), paired with solution-oriented terminology replacing apocalyptic or speculative labels."
+  ],
+  "keywords": [
+    "Strategic Concept Ranking",
+    "Economic Subfields",
+    "Clean Cooking Economics",
+    "Electrification Economics",
+    "Clean Development Finance",
+    "Clean Economic Convergence",
+    "Academic Canon Entry",
+    "Multilateral Policy"
+  ],
+  "jelCodes": [
+    "B41",
+    "O10",
+    "Q40",
+    "Q54"
+  ],
+  "jelNote": "Economic methodology and taxonomy; economic development; energy economics; climate economics.",
+  "method": "Five-dimension 0–100 weighted composite index across 132 verified taxonomy concepts, anchored to six subfield-entry criteria (JEL alignment, peer-reviewed record, multilateral relevance, PhD presence, policy linkage, and association recognition) and 25 verified multilateral/peer-reviewed sources.",
+  "contents": [
+    "S01 Executive Summary & Core Findings (2 pp.)",
+    "S02 Methodology: Taxonomy, Scoring, and Subfield-Entry Criteria (3 pp.)",
+    "S03 Tier 1 Analysis: Originated Concepts and Strategic Brand Architecture (3 pp.)",
+    "S04 Tier 2 Analysis: Formalized Subfields and Academic Wedge Strategies (4 pp.)",
+    "S05 Tier 3 Analysis: Further Developed Concepts and Institutional Synthesis Anchors (3 pp.)",
+    "S06 Strategic Portfolio Archetypes and Communication Strategy (3 pp.)",
+    "S07 Evidence Base: Multilateral Metrics and Century-Scale Context (2 pp.)",
+    "S08 Recommendations, Limitations, and Conclusion (2 pp.)",
+    "REF References & Verified Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25696961",
+  "license": "CC BY 4.0"
+}
