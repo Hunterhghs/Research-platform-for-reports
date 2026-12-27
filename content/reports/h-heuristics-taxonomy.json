@@ -1,0 +1,63 @@
+{
+  "slug": "h-heuristics-taxonomy",
+  "number": "HH-2026-117",
+  "title": "The H Heuristics Taxonomy: Architecture and Attribution of 132 Economic Concepts and Subfields",
+  "subtitle": "Architecture and Attribution of 132 Economic Concepts and Subfields Across Global Development, Clean Energy, Artificial Intelligence, and Systemic Resilience",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "H Heuristics Research Report",
+  "institution": "H Heuristics",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "language": "en",
+  "pdf": "h-heuristics-taxonomy.pdf",
+  "pages": 27,
+  "dek": "Authoritative open-access reference architecture and attribution registry for 132 standalone economic concepts, terms, and subfields across four H Heuristics research portals—organized into 28 Tier 1 Originated (21.2%), 66 Tier 2 Formalized (50.0%), and 38 Tier 3 Further Developed (28.8%) entries.",
+  "topics": [
+    "Institutions & Governance",
+    "Technology & Innovation",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This report presents the H Heuristics Taxonomy as an authoritative, open-access reference architecture for 132 standalone economic concepts, terms, and subfields as of 27 December 2026. The empirical scope encompasses four integrated portals—the Independent Taxonomy app, Global Outlook (184 reports), Polycrisis Resilience (154 reports), and Digital Reports (774 reports)—organized across four thematic pillars: Global Development, Clean Energy, AI and Digital Systems, and Systemic Resilience. The central research question concerns how economic concepts can be transparently attributed according to their intellectual provenance without recourse to historical reclassification. The taxonomy applies a three-tier attribution model: Tier 1 Originated comprises 28 concepts (21.2%), including Clean Economic Convergence, Polycrisis Resilience, Polycrisis Economics, Climate Survivability Economics, and Human Exposure Economics; Tier 2 Formalized/Formally Established comprises 66 subfields (50.0%), spanning clean cooking, clean transition, clean electrification, distributed energy, and decarbonization economics; Tier 3 Further Developed comprises 38 mainstream or multilateral fields (28.8%), including clean energy economics, climate finance economics, digital infrastructure economics, and universal basic infrastructure.",
+    "Headline findings indicate that exactly half of the catalogue consists of formally established subfields, while originated concepts establish novel analytical territory and further-developed fields document H Heuristics synthesis of pre-existing mainstream domains. Each concept is assigned precisely one attribution tier, one thematic pillar, and at least one portal association, ensuring consistent definition application across the ecosystem. Scholarly positioning complements rather than replaces existing systems such as the JEL classification, and CC BY 4.0 licensing permits unrestricted open-access reuse with attribution. Policy and strategic implications include standardized reference support for development economics, clean energy transition planning, digital finance governance, and polycrisis resilience research, with the complete 132-concept attribution inventory serving as the permanent citation target for all subsequent scholarly and policy engagement with H Heuristics concepts."
+  ],
+  "findings": [
+    "Current-state 132-concept catalogue: 28 Tier 1 Originated (21.2%), 66 Tier 2 Formalized / Formally Established (50.0%), and 38 Tier 3 Further Developed (28.8%).",
+    "Four thematic pillars organizing the taxonomy: Global Development, Clean Energy, AI and Digital Systems, and Systemic Resilience.",
+    "Cross-portal integration across four operational ecosystems: Independent Taxonomy app, Global Outlook (184 reports), Polycrisis Resilience (154 reports), and Digital Reports (774 reports) — 1,112 portal reports total.",
+    "Strict one-tier, one-pillar provenance rule ensuring each concept is transparently attributed without historical reclassification.",
+    "Complements existing classification standards such as the AEA JEL classification system (~850 three-level codes) under unrestricted CC BY 4.0 open-access licensing."
+  ],
+  "keywords": [
+    "H Heuristics Taxonomy",
+    "Clean Economic Convergence",
+    "Economic Subfields",
+    "Originated Concepts",
+    "Formalized Subfields",
+    "Polycrisis Resilience",
+    "Global Development",
+    "Open-Access Reference"
+  ],
+  "jelCodes": [
+    "B41",
+    "O10",
+    "Q40",
+    "Q50"
+  ],
+  "jelNote": "Economic methodology and taxonomy; economic development; energy economics; environmental economics.",
+  "method": "Three-tier provenance attribution taxonomy mapping 132 standalone concepts across four thematic pillars and four open-access research portals, aligned as a complement to the AEA JEL classification system.",
+  "contents": [
+    "S01 Executive Summary & Core Findings (2 pp.)",
+    "S02 Tier 1: Originated Concepts (28 Concepts, 21.2%) (3 pp.)",
+    "S03 Tier 2: Formalized / Formally Established Subfields (66 Concepts, 50.0%) (4 pp.)",
+    "S04 Tier 3: Further Developed Fields and Concepts (38 Concepts, 28.8%) (3 pp.)",
+    "S05 Thematic Pillars and Cross-Cutting Architecture (3 pp.)",
+    "S06 Portal Ecosystem and Report Integration (3 pp.)",
+    "S07 Scholarly Positioning and Reference Applications (3 pp.)",
+    "S08 Complete 132-Concept Attribution Inventory (4 pp.)"
+  ],
+  "doi": "10.5281/zenodo.25696212",
+  "license": "CC BY 4.0"
+}
