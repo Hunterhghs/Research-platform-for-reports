@@ -393,9 +393,9 @@ function seriesSection() {
         .map(
           (x) => `<li class="seriescard">
         <p class="eyebrow">Series · ${esc(new URL(x.url).host)}</p>
-        <h3 class="seriescard__title"><a href="${x.url}/">${esc(x.name)}</a></h3>
+        <h3 class="seriescard__title"><a href="${x.url}">${esc(x.name)}</a></h3>
         <p class="seriescard__dek">${esc(x.description)}</p>
-        <p><a class="btn btn--primary" href="${x.url}/">Visit the series →</a></p>
+        <p><a class="btn btn--primary" href="${x.url}">Visit the series →</a></p>
       </li>`
         )
         .join('')}
@@ -412,7 +412,7 @@ function pageReports(reports, topics) {
     <h1 class="pagehead__title">Reports</h1>
     <p class="pagehead__lede">${reports.length} reports in the ${esc(config.series)} series. Every report is open access; each page carries the abstract, key findings, structured metadata, and the full PDF.</p>
     ${(config.seriesSites || []).length ? `<p class="pagehead__also">Also from H Heuristics: ${config.seriesSites
-      .map((x) => `<a href="${x.url}/">${esc(x.name)}</a>`)
+      .map((x) => `<a href="${x.url}">${esc(x.name)}</a>`)
       .join(' · ')} — <a href="#series">about the series</a></p>` : ''}
   </div>
 </section>

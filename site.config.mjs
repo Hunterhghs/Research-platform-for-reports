@@ -74,10 +74,10 @@ export default {
   // Companion series published on their own sites, listed on /reports/.
   seriesSites: [
     {
-      name: 'Polycrisis Resilience Series',
-      url: 'https://polycrisisresilience.hheuristics.com',
+      name: 'Global Outlook Series (IDEAS/RePEc)',
+      url: 'https://ideas.repec.org/s/hhr/glbout.html',
       description:
-        'A separate H Heuristics series on how societies can anticipate, absorb and recover from interconnected global crises — climate change, pollution, fragile food and energy systems, pandemics, financial shocks and conflict. Plain-language, open-access reports, each with its own DOI.',
+        'The H Heuristics Global Outlook Series indexed on IDEAS/RePEc — standalone open-access research reports on clean economic convergence, technology diffusion, energy access, climate adaptation, and global development, each with permanent DOI metadata.',
     },
   ],
 
